@@ -1,0 +1,2094 @@
+{
+  "track": "A",
+  "downloads_bytes": 0,
+  "fst_summary": {
+    "n_loci": 50,
+    "statistic": "stretch presence/absence as one biallelic marker per locus (counts from stored HGDP hom/het/n)",
+    "hudson_fst": {
+      "median": 0.0307,
+      "mean": 0.0395,
+      "min": -0.0325,
+      "max": 0.1819,
+      "n_negative": 6
+    },
+    "wc_fst": {
+      "median": 0.0275,
+      "mean": 0.0361
+    },
+    "af_variance_across_7_pops": {
+      "median": 0.00701,
+      "mean": 0.00908
+    },
+    "pooled_af": {
+      "median": 0.1202,
+      "mean": 0.1269,
+      "n_in_10_16pct": 16
+    },
+    "sampling_null_panmixia": {
+      "description": "SURROGATE, not the requested empirical background-SNP null: per-locus multinomial resampling under panmixia with the same pooled frequency and sample sizes (2000 reps/locus)",
+      "hudson_null_median": -0.0044,
+      "hudson_null_mean": -0.0,
+      "wc_null_median": -0.004,
+      "mannwhitney_obs_vs_null_p": 5.996154629334552e-15,
+      "observed_mean_hudson": 0.0395,
+      "null_mean_of_means": 0.0,
+      "p_mean_upper_tail": 0.0001999600079984003,
+      "p_mean_lower_tail": 1.0,
+      "n_loci_p_upper_lt_0.05": 15
+    },
+    "empirical_background_snp_null": "NOT COMPUTED: HGDP VCF slices are not on disk and fetching them (~6 MB per 34-kb locus; ~300 MB for 50 loci plus background windows) exceeds the 50 MB download cap",
+    "mean_af_by_pop": {
+      "San": 0.13,
+      "Mbuti": 0.1092,
+      "Biaka": 0.1245,
+      "Mandenka": 0.1459,
+      "Yoruba": 0.1241,
+      "BantuKenya": 0.13,
+      "BantuSouthAfrica": 0.1113
+    }
+  },
+  "gene_overlap": {
+    "annotation": "UCSC refGene hg19 (paper2_checks/annotations/refGene.txt.gz), gene body overlap",
+    "HGDP50": {
+      "n_with_any_gene": 24,
+      "n_with_protein_coding": 24,
+      "n_intergenic": 26,
+      "flagged": {
+        "34kb_afr10_ge50_chr3_143410000": [
+          "SLC9A9:metabolic"
+        ],
+        "20kb_afr10_ge42_chr11_134122000": [
+          "ACAD8:metabolic"
+        ]
+      },
+      "protein_coding_genes": [
+        "ACAD8",
+        "ARRB2",
+        "CASP7",
+        "DDC",
+        "DHPS",
+        "FIGNL1",
+        "IDO2",
+        "KCNIP4",
+        "LCN2",
+        "LINC00368",
+        "LINC00470",
+        "LOC101559451",
+        "LOC143666",
+        "MS4A18",
+        "MS4A8",
+        "NRAP",
+        "PABPC1",
+        "PARD6G",
+        "PELP1",
+        "PHRF1",
+        "PTDSS2",
+        "PTGES2",
+        "PTGES2-AS1",
+        "SI",
+        "SLC9A9",
+        "SNX29",
+        "THYN1",
+        "TMTC1",
+        "TSPAN9",
+        "UNC13C",
+        "WDR83",
+        "WDR83OS",
+        "ZC3H3",
+        "ZNF398",
+        "ZNF425",
+        "ZSWIM4"
+      ]
+    },
+    "NYGC30x_top10": {
+      "n_with_protein_coding": 8,
+      "flagged": {
+        "chr7:138.18": [
+          "TRIM24:immune/defense"
+        ],
+        "chr2:190.37": [
+          "SLC40A1:metabolic"
+        ]
+      },
+      "per_locus": {
+        "chr4:64.78": [],
+        "chr8:113.47": [
+          "CSMD3"
+        ],
+        "chr8:36.16": [],
+        "chr7:138.18": [
+          "SVOPL",
+          "TRIM24"
+        ],
+        "chr8:95.70": [
+          "DPY19L4",
+          "ESRP1"
+        ],
+        "chr3:167.97": [
+          "EGFEM1P"
+        ],
+        "chr14:87.46": [
+          "LINC01148"
+        ],
+        "chr3:19.27": [
+          "KCNH8"
+        ],
+        "chr2:190.37": [
+          "SLC40A1"
+        ],
+        "chr1:101.11": [
+          "LINC01349",
+          "VCAM1"
+        ]
+      }
+    },
+    "caveat": "Flagging is by gene-symbol prefix heuristic, not a curated GO/immune list; overlap does not imply selection."
+  },
+  "top10_genes": [
+    {
+      "id": "chr4:64.78",
+      "ch": "4",
+      "hg19_start": 64640463,
+      "hg19_end": 64946797,
+      "nygc30x_kb": 222.2,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": []
+    },
+    {
+      "id": "chr8:113.47",
+      "ch": "8",
+      "hg19_start": 113320188,
+      "hg19_end": 113578197,
+      "nygc30x_kb": 82.0,
+      "status": "Shrank <100 kb (retained ~82 kb core)",
+      "genes_overlap": [
+        "CSMD3"
+      ],
+      "protein_coding_overlap": [
+        "CSMD3"
+      ],
+      "genes_within_50kb": [],
+      "flags": []
+    },
+    {
+      "id": "chr8:36.16",
+      "ch": "8",
+      "hg19_start": 36077329,
+      "hg19_end": 36325695,
+      "nygc30x_kb": 217.4,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": []
+    },
+    {
+      "id": "chr7:138.18",
+      "ch": "7",
+      "hg19_start": 138120824,
+      "hg19_end": 138307696,
+      "nygc30x_kb": 169.9,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [
+        "SVOPL",
+        "TRIM24"
+      ],
+      "protein_coding_overlap": [
+        "SVOPL",
+        "TRIM24"
+      ],
+      "genes_within_50kb": [],
+      "flags": [
+        "TRIM24:immune/defense"
+      ]
+    },
+    {
+      "id": "chr8:95.70",
+      "ch": "8",
+      "hg19_start": 95652474,
+      "hg19_end": 95812622,
+      "nygc30x_kb": 158.6,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [
+        "DPY19L4",
+        "ESRP1"
+      ],
+      "protein_coding_overlap": [
+        "DPY19L4",
+        "ESRP1"
+      ],
+      "genes_within_50kb": [
+        "INTS8",
+        "LOC100288748"
+      ],
+      "flags": []
+    },
+    {
+      "id": "chr3:167.97",
+      "ch": "3",
+      "hg19_start": 167916969,
+      "hg19_end": 168037129,
+      "nygc30x_kb": 137.0,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [
+        "EGFEM1P"
+      ],
+      "protein_coding_overlap": [
+        "EGFEM1P"
+      ],
+      "genes_within_50kb": [],
+      "flags": []
+    },
+    {
+      "id": "chr14:87.46",
+      "ch": "14",
+      "hg19_start": 87364162,
+      "hg19_end": 87484202,
+      "nygc30x_kb": 81.5,
+      "status": "Shrank <100 kb (retained ~82 kb core)",
+      "genes_overlap": [
+        "LINC01148"
+      ],
+      "protein_coding_overlap": [
+        "LINC01148"
+      ],
+      "genes_within_50kb": [],
+      "flags": []
+    },
+    {
+      "id": "chr3:19.27",
+      "ch": "3",
+      "hg19_start": 19208832,
+      "hg19_end": 19328399,
+      "nygc30x_kb": 119.6,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [
+        "KCNH8"
+      ],
+      "protein_coding_overlap": [
+        "KCNH8"
+      ],
+      "genes_within_50kb": [
+        "MIR4791"
+      ],
+      "flags": []
+    },
+    {
+      "id": "chr2:190.37",
+      "ch": "2",
+      "hg19_start": 190360757,
+      "hg19_end": 190475908,
+      "nygc30x_kb": 100.1,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [
+        "SLC40A1"
+      ],
+      "protein_coding_overlap": [
+        "SLC40A1"
+      ],
+      "genes_within_50kb": [
+        "WDR75"
+      ],
+      "flags": [
+        "SLC40A1:metabolic"
+      ]
+    },
+    {
+      "id": "chr1:101.11",
+      "ch": "1",
+      "hg19_start": 101082294,
+      "hg19_end": 101193323,
+      "nygc30x_kb": 111.0,
+      "status": "Validated >=100 kb",
+      "genes_overlap": [
+        "LINC01349",
+        "VCAM1"
+      ],
+      "protein_coding_overlap": [
+        "LINC01349",
+        "VCAM1"
+      ],
+      "genes_within_50kb": [],
+      "flags": []
+    }
+  ],
+  "loci": [
+    {
+      "id": "34kb_afr08_ge65_chr7_88156000",
+      "grp": "P1_Den34",
+      "span_kb": 29.2,
+      "pooled_af": 0.11538461538461539,
+      "af_var": 0.00602405134201463,
+      "af_min": 0.038461538461538464,
+      "af_max": 0.25,
+      "hudson_fst": 0.013253182020199957,
+      "wc_fst": 0.003828385057430994,
+      "afs": {
+        "San": 0.25,
+        "Mbuti": 0.0385,
+        "Biaka": 0.1818,
+        "Mandenka": 0.1136,
+        "Yoruba": 0.1136,
+        "BantuKenya": 0.0455,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.004927506750915776,
+      "null_hudson_p_upper": 0.24687656171914044,
+      "hudson_excess_over_null_median": 0.018180688771115734,
+      "ch": "7",
+      "hg19_start": 88156000,
+      "hg19_end": 88190000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr1_197776000",
+      "grp": "P1_Den34",
+      "span_kb": 24.9,
+      "pooled_af": 0.0625,
+      "af_var": 0.0028122130394857667,
+      "af_min": 0.0,
+      "af_max": 0.13636363636363635,
+      "hudson_fst": 0.006908189632442148,
+      "wc_fst": 0.010291510249495572,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.0,
+        "Biaka": 0.0455,
+        "Mandenka": 0.1136,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.1364,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.004252078708158356,
+      "null_hudson_p_upper": 0.3183408295852074,
+      "hudson_excess_over_null_median": 0.011160268340600504,
+      "ch": "1",
+      "hg19_start": 197776000,
+      "hg19_end": 197810000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "DENND1B"
+      ],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr10_57462000",
+      "grp": "P1_Den34",
+      "span_kb": 31.8,
+      "pooled_af": 0.09615384615384616,
+      "af_var": 0.0047900362312512665,
+      "af_min": 0.0,
+      "af_max": 0.1875,
+      "hudson_fst": 0.011450909662289897,
+      "wc_fst": 0.007462126821051666,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.1154,
+        "Biaka": 0.1136,
+        "Mandenka": 0.0682,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.0037156487766534492,
+      "null_hudson_p_upper": 0.2798600699650175,
+      "hudson_excess_over_null_median": 0.015166558438943347,
+      "ch": "10",
+      "hg19_start": 57462000,
+      "hg19_end": 57496000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr10_66426000",
+      "grp": "P1_Den34",
+      "span_kb": 31.3,
+      "pooled_af": 0.14423076923076922,
+      "af_var": 0.0094687418496422,
+      "af_min": 0.0625,
+      "af_max": 0.3181818181818182,
+      "hudson_fst": 0.023092678000874032,
+      "wc_fst": 0.030507269735810996,
+      "afs": {
+        "San": 0.25,
+        "Mbuti": 0.1923,
+        "Biaka": 0.0682,
+        "Mandenka": 0.0909,
+        "Yoruba": 0.1591,
+        "BantuKenya": 0.3182,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.005115801403047841,
+      "null_hudson_p_upper": 0.17341329335332334,
+      "hudson_excess_over_null_median": 0.028208479403921873,
+      "ch": "10",
+      "hg19_start": 66426000,
+      "hg19_end": 66460000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr7_50494000",
+      "grp": "P1_Den34",
+      "span_kb": 33.2,
+      "pooled_af": 0.09615384615384616,
+      "af_var": 0.006707417000249168,
+      "af_min": 0.0,
+      "af_max": 0.22727272727272727,
+      "hudson_fst": 0.03211109528583861,
+      "wc_fst": 0.03186084732286834,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.1923,
+        "Biaka": 0.0682,
+        "Mandenka": 0.0682,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.2273,
+        "BantuSouthAfrica": 0.125
+      },
+      "null_hudson_median": -0.003987482445009724,
+      "null_hudson_p_upper": 0.12443778110944528,
+      "hudson_excess_over_null_median": 0.03609857773084833,
+      "ch": "7",
+      "hg19_start": 50494000,
+      "hg19_end": 50528000,
+      "genes_overlap": [
+        "DDC",
+        "FIGNL1"
+      ],
+      "protein_coding_overlap": [
+        "DDC",
+        "FIGNL1"
+      ],
+      "genes_within_50kb": [
+        "IKZF1"
+      ],
+      "flags": [],
+      "catalog_genes": "DDC,FIGNL1,IKZF1"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr5_29626000",
+      "grp": "P1_Den34",
+      "span_kb": 17.6,
+      "pooled_af": 0.028846153846153848,
+      "af_var": 0.0011068476977567883,
+      "af_min": 0.0,
+      "af_max": 0.06818181818181818,
+      "hudson_fst": 0.03555199144613733,
+      "wc_fst": 0.015555882252143782,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0,
+        "Biaka": 0.0,
+        "Mandenka": 0.0682,
+        "Yoruba": 0.0682,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.0031060847403631873,
+      "null_hudson_p_upper": 0.06256256256256257,
+      "hudson_excess_over_null_median": 0.038658076186500516,
+      "ch": "5",
+      "hg19_start": 29626000,
+      "hg19_end": 29660000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr14_41646000",
+      "grp": "P1_Den34",
+      "span_kb": 28.6,
+      "pooled_af": 0.1971153846153846,
+      "af_var": 0.010428686018720984,
+      "af_min": 0.125,
+      "af_max": 0.4230769230769231,
+      "hudson_fst": 0.023575608107254474,
+      "wc_fst": 0.026928644454163014,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.4231,
+        "Biaka": 0.2045,
+        "Mandenka": 0.1364,
+        "Yoruba": 0.1591,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.125
+      },
+      "null_hudson_median": -0.005991071180329047,
+      "null_hudson_p_upper": 0.17541229385307347,
+      "hudson_excess_over_null_median": 0.02956667928758352,
+      "ch": "14",
+      "hg19_start": 41646000,
+      "hg19_end": 41680000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "LINC02315"
+      ],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr8_101694000",
+      "grp": "P1_Den34",
+      "span_kb": 33.4,
+      "pooled_af": 0.1971153846153846,
+      "af_var": 0.010005185786435788,
+      "af_min": 0.0,
+      "af_max": 0.29545454545454547,
+      "hudson_fst": 0.03121214621414162,
+      "wc_fst": 0.024669644133291764,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.0,
+        "Biaka": 0.2045,
+        "Mandenka": 0.2955,
+        "Yoruba": 0.2273,
+        "BantuKenya": 0.2273,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.008099384318736351,
+      "null_hudson_p_upper": 0.1184407796101949,
+      "hudson_excess_over_null_median": 0.039311530532877975,
+      "ch": "8",
+      "hg19_start": 101694000,
+      "hg19_end": 101728000,
+      "genes_overlap": [
+        "MIR7705",
+        "PABPC1"
+      ],
+      "protein_coding_overlap": [
+        "PABPC1"
+      ],
+      "genes_within_50kb": [
+        "SNX31"
+      ],
+      "flags": [],
+      "catalog_genes": "MIR7705,PABPC1"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr8_40946000",
+      "grp": "P1_Den34",
+      "span_kb": 32.1,
+      "pooled_af": 0.09134615384615384,
+      "af_var": 0.005600232736377841,
+      "af_min": 0.0,
+      "af_max": 0.1875,
+      "hudson_fst": 0.03918794244152778,
+      "wc_fst": 0.017741199265945647,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0682,
+        "Mandenka": 0.1591,
+        "Yoruba": 0.1136,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.004293372942254136,
+      "null_hudson_p_upper": 0.06946526736631684,
+      "hudson_excess_over_null_median": 0.043481315383781916,
+      "ch": "8",
+      "hg19_start": 40946000,
+      "hg19_end": 40980000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr2_157684000",
+      "grp": "P1_Den34",
+      "span_kb": 33.3,
+      "pooled_af": 0.1201923076923077,
+      "af_var": 0.00675638282172373,
+      "af_min": 0.0,
+      "af_max": 0.20454545454545456,
+      "hudson_fst": 0.043154283987034865,
+      "wc_fst": 0.023130171092469256,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0,
+        "Biaka": 0.2045,
+        "Mandenka": 0.1364,
+        "Yoruba": 0.1136,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.005289971343146615,
+      "null_hudson_p_upper": 0.06796601699150424,
+      "hudson_excess_over_null_median": 0.04844425533018148,
+      "ch": "2",
+      "hg19_start": 157684000,
+      "hg19_end": 157718000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "20kb_afr10_ge42_chr13_111740000",
+      "grp": "P1_Den34",
+      "span_kb": 18.8,
+      "pooled_af": 0.16346153846153846,
+      "af_var": 0.02402120570280535,
+      "af_min": 0.0,
+      "af_max": 0.46153846153846156,
+      "hudson_fst": 0.14773821868511725,
+      "wc_fst": 0.11904231787426185,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.4615,
+        "Biaka": 0.2273,
+        "Mandenka": 0.0682,
+        "Yoruba": 0.0909,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.004807062131395595,
+      "null_hudson_p_upper": 0.0004997501249375312,
+      "hudson_excess_over_null_median": 0.15254528081651283,
+      "ch": "13",
+      "hg19_start": 111740000,
+      "hg19_end": 111760000,
+      "genes_overlap": [
+        "LINC00368"
+      ],
+      "protein_coding_overlap": [
+        "LINC00368"
+      ],
+      "genes_within_50kb": [
+        "ARHGEF7",
+        "ARHGEF7-AS1",
+        "ARHGEF7-AS2",
+        "LOC101060553"
+      ],
+      "flags": [],
+      "catalog_genes": "ARHGEF7,ARHGEF7-AS2,LINC00368"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr18_1252000",
+      "grp": "P1_Den34",
+      "span_kb": 24.9,
+      "pooled_af": 0.08173076923076923,
+      "af_var": 0.005976750158349808,
+      "af_min": 0.0,
+      "af_max": 0.22727272727272727,
+      "hudson_fst": 0.07115289304613882,
+      "wc_fst": 0.06515379768300375,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0455,
+        "Mandenka": 0.2273,
+        "Yoruba": 0.0682,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.004186503037950952,
+      "null_hudson_p_upper": 0.013493253373313344,
+      "hudson_excess_over_null_median": 0.07533939608408978,
+      "ch": "18",
+      "hg19_start": 1252000,
+      "hg19_end": 1286000,
+      "genes_overlap": [
+        "LINC00470"
+      ],
+      "protein_coding_overlap": [
+        "LINC00470"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "LINC00470"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr11_60460000",
+      "grp": "P1_Den34",
+      "span_kb": 31.4,
+      "pooled_af": 0.17307692307692307,
+      "af_var": 0.009273436475141021,
+      "af_min": 0.0,
+      "af_max": 0.29545454545454547,
+      "hudson_fst": 0.023568852332910922,
+      "wc_fst": 0.039449722073927836,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.0,
+        "Biaka": 0.2045,
+        "Mandenka": 0.2955,
+        "Yoruba": 0.0909,
+        "BantuKenya": 0.2273,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.0050304622276535985,
+      "null_hudson_p_upper": 0.1664167916041979,
+      "hudson_excess_over_null_median": 0.02859931456056452,
+      "ch": "11",
+      "hg19_start": 60460000,
+      "hg19_end": 60494000,
+      "genes_overlap": [
+        "MS4A18",
+        "MS4A8"
+      ],
+      "protein_coding_overlap": [
+        "MS4A18",
+        "MS4A8"
+      ],
+      "genes_within_50kb": [
+        "LINC00301",
+        "MS4A15"
+      ],
+      "flags": [],
+      "catalog_genes": "LINC00301,MS4A18,MS4A8"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr18_77966000",
+      "grp": "P1_Den34",
+      "span_kb": 31.8,
+      "pooled_af": 0.14423076923076922,
+      "af_var": 0.011527334844642537,
+      "af_min": 0.06818181818181818,
+      "af_max": 0.3409090909090909,
+      "hudson_fst": 0.046884952001956644,
+      "wc_fst": 0.08485968806720383,
+      "afs": {
+        "San": 0.25,
+        "Mbuti": 0.0769,
+        "Biaka": 0.3409,
+        "Mandenka": 0.0682,
+        "Yoruba": 0.0682,
+        "BantuKenya": 0.0909,
+        "BantuSouthAfrica": 0.125
+      },
+      "null_hudson_median": -0.004476267087617411,
+      "null_hudson_p_upper": 0.05247376311844078,
+      "hudson_excess_over_null_median": 0.051361219089574056,
+      "ch": "18",
+      "hg19_start": 77966000,
+      "hg19_end": 78000000,
+      "genes_overlap": [
+        "PARD6G"
+      ],
+      "protein_coding_overlap": [
+        "PARD6G"
+      ],
+      "genes_within_50kb": [
+        "PARD6G-AS1"
+      ],
+      "flags": [],
+      "catalog_genes": "PARD6G"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr6_127044000",
+      "grp": "P1_Den34",
+      "span_kb": 33.1,
+      "pooled_af": 0.16826923076923078,
+      "af_var": 0.009266195755487714,
+      "af_min": 0.08333333333333333,
+      "af_max": 0.3125,
+      "hudson_fst": 0.022098897745098846,
+      "wc_fst": 0.03296465931363773,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.2308,
+        "Biaka": 0.2727,
+        "Mandenka": 0.0909,
+        "Yoruba": 0.0909,
+        "BantuKenya": 0.1364,
+        "BantuSouthAfrica": 0.3125
+      },
+      "null_hudson_median": -0.006525799366214474,
+      "null_hudson_p_upper": 0.19540229885057472,
+      "hudson_excess_over_null_median": 0.02862469711131332,
+      "ch": "6",
+      "hg19_start": 127044000,
+      "hg19_end": 127078000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr3_22870000",
+      "grp": "P1_Den34",
+      "span_kb": 29.9,
+      "pooled_af": 0.09615384615384616,
+      "af_var": 0.005599829463465826,
+      "af_min": 0.0,
+      "af_max": 0.16666666666666666,
+      "hudson_fst": 0.026947954164097065,
+      "wc_fst": 0.026761986443621565,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.0,
+        "Biaka": 0.1591,
+        "Mandenka": 0.1591,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.0909,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.003052529436478664,
+      "null_hudson_p_upper": 0.1329335332333833,
+      "hudson_excess_over_null_median": 0.03000048360057573,
+      "ch": "3",
+      "hg19_start": 22870000,
+      "hg19_end": 22904000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr3_143410000",
+      "grp": "P1_Den34",
+      "span_kb": 33.0,
+      "pooled_af": 0.0625,
+      "af_var": 0.002476738490724504,
+      "af_min": 0.0,
+      "af_max": 0.13636363636363635,
+      "hudson_fst": -0.0013562081502116366,
+      "wc_fst": 0.007193461965800072,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.0385,
+        "Biaka": 0.1136,
+        "Mandenka": 0.0227,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.1364,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.002831238208440315,
+      "null_hudson_p_upper": 0.4752623688155922,
+      "hudson_excess_over_null_median": 0.0014750300582286786,
+      "ch": "3",
+      "hg19_start": 143410000,
+      "hg19_end": 143444000,
+      "genes_overlap": [
+        "SLC9A9"
+      ],
+      "protein_coding_overlap": [
+        "SLC9A9"
+      ],
+      "genes_within_50kb": [],
+      "flags": [
+        "SLC9A9:metabolic"
+      ],
+      "catalog_genes": "SLC9A9"
+    },
+    {
+      "id": "20kb_afr10_ge42_chr12_29738000",
+      "grp": "P1_Den34",
+      "span_kb": 19.2,
+      "pooled_af": 0.12980769230769232,
+      "af_var": 0.009457435047470014,
+      "af_min": 0.0,
+      "af_max": 0.29545454545454547,
+      "hudson_fst": 0.0594614674509263,
+      "wc_fst": 0.06608510309366482,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0769,
+        "Biaka": 0.0227,
+        "Mandenka": 0.2955,
+        "Yoruba": 0.1364,
+        "BantuKenya": 0.1364,
+        "BantuSouthAfrica": 0.125
+      },
+      "null_hudson_median": -0.003953327856937231,
+      "null_hudson_p_upper": 0.028985507246376812,
+      "hudson_excess_over_null_median": 0.06341479530786354,
+      "ch": "12",
+      "hg19_start": 29738000,
+      "hg19_end": 29758000,
+      "genes_overlap": [
+        "TMTC1"
+      ],
+      "protein_coding_overlap": [
+        "TMTC1"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "TMTC1"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr2_188818000",
+      "grp": "P1_Den34",
+      "span_kb": 22.7,
+      "pooled_af": 0.18269230769230768,
+      "af_var": 0.01350559163059163,
+      "af_min": 0.0,
+      "af_max": 0.3409090909090909,
+      "hudson_fst": 0.05747865034757695,
+      "wc_fst": 0.0771755244281973,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.0,
+        "Biaka": 0.0682,
+        "Mandenka": 0.2727,
+        "Yoruba": 0.3409,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.125
+      },
+      "null_hudson_median": -0.005792081540097747,
+      "null_hudson_p_upper": 0.037481259370314844,
+      "hudson_excess_over_null_median": 0.0632707318876747,
+      "ch": "2",
+      "hg19_start": 188818000,
+      "hg19_end": 188852000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "LINC01090"
+      ],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr8_122280000",
+      "grp": "P1_Den34",
+      "span_kb": 19.5,
+      "pooled_af": 0.19230769230769232,
+      "af_var": 0.01988482634789453,
+      "af_min": 0.0,
+      "af_max": 0.36363636363636365,
+      "hudson_fst": 0.11544137646454121,
+      "wc_fst": 0.06565788307742867,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0,
+        "Biaka": 0.2273,
+        "Mandenka": 0.25,
+        "Yoruba": 0.2273,
+        "BantuKenya": 0.3636,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.006261399766701802,
+      "null_hudson_p_upper": 0.0024987506246876563,
+      "hudson_excess_over_null_median": 0.12170277623124301,
+      "ch": "8",
+      "hg19_start": 122280000,
+      "hg19_end": 122314000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr15_54534000",
+      "grp": "P1_Den34",
+      "span_kb": 31.3,
+      "pooled_af": 0.10576923076923077,
+      "af_var": 0.007796690488998181,
+      "af_min": 0.0,
+      "af_max": 0.25,
+      "hudson_fst": 0.05055450833392384,
+      "wc_fst": 0.016177443987066473,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0769,
+        "Biaka": 0.0909,
+        "Mandenka": 0.1591,
+        "Yoruba": 0.1136,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.25
+      },
+      "null_hudson_median": -0.004415959240617967,
+      "null_hudson_p_upper": 0.047976011994003,
+      "hudson_excess_over_null_median": 0.054970467574541805,
+      "ch": "15",
+      "hg19_start": 54534000,
+      "hg19_end": 54568000,
+      "genes_overlap": [
+        "UNC13C"
+      ],
+      "protein_coding_overlap": [
+        "UNC13C"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "UNC13C"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr3_66890000",
+      "grp": "P1_Den34",
+      "span_kb": 33.6,
+      "pooled_af": 0.02403846153846154,
+      "af_var": 0.0009703928792652569,
+      "af_min": 0.0,
+      "af_max": 0.08333333333333333,
+      "hudson_fst": -0.029439545820949365,
+      "wc_fst": -0.007598167547269295,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0227,
+        "Mandenka": 0.0,
+        "Yoruba": 0.0227,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.0028534741047225583,
+      "null_hudson_p_upper": 0.977364185110664,
+      "hudson_excess_over_null_median": -0.026586071716226806,
+      "ch": "3",
+      "hg19_start": 66890000,
+      "hg19_end": 66924000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr17_4586000",
+      "grp": "P1_Den34",
+      "span_kb": 30.0,
+      "pooled_af": 0.028846153846153848,
+      "af_var": 0.0003797193482508168,
+      "af_min": 0.0,
+      "af_max": 0.045454545454545456,
+      "hudson_fst": -0.01714753442217447,
+      "wc_fst": -0.0257878371925127,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0227,
+        "Mandenka": 0.0455,
+        "Yoruba": 0.0227,
+        "BantuKenya": 0.0455,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.0028534741047225583,
+      "null_hudson_p_upper": 0.8347521281922884,
+      "hudson_excess_over_null_median": -0.014294060317451913,
+      "ch": "17",
+      "hg19_start": 4586000,
+      "hg19_end": 4620000,
+      "genes_overlap": [
+        "ARRB2",
+        "LOC101559451",
+        "PELP1"
+      ],
+      "protein_coding_overlap": [
+        "ARRB2",
+        "LOC101559451",
+        "PELP1"
+      ],
+      "genes_within_50kb": [
+        "ALOX15",
+        "CXCL16",
+        "MED11",
+        "ZMYND15"
+      ],
+      "flags": [],
+      "catalog_genes": "ARRB2,CXCL16,LOC101559451,MED11,PELP1"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr9_130888000",
+      "grp": "P1_Den34",
+      "span_kb": 17.4,
+      "pooled_af": 0.02403846153846154,
+      "af_var": 0.003528086132981237,
+      "af_min": 0.0,
+      "af_max": 0.16666666666666666,
+      "hudson_fst": 0.03008790844252773,
+      "wc_fst": 0.04692697176303228,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0227,
+        "Mandenka": 0.0,
+        "Yoruba": 0.0,
+        "BantuKenya": 0.0455,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.0038022813688214324,
+      "null_hudson_p_upper": 0.07261724659606657,
+      "hudson_excess_over_null_median": 0.03389018981134916,
+      "ch": "9",
+      "hg19_start": 130888000,
+      "hg19_end": 130922000,
+      "genes_overlap": [
+        "LCN2",
+        "PTGES2",
+        "PTGES2-AS1"
+      ],
+      "protein_coding_overlap": [
+        "LCN2",
+        "PTGES2",
+        "PTGES2-AS1"
+      ],
+      "genes_within_50kb": [
+        "C9orf16",
+        "CIZ1",
+        "DNM1",
+        "SLC25A25",
+        "SLC25A25-AS1"
+      ],
+      "flags": [],
+      "catalog_genes": "C9orf16,CIZ1,LCN2,PTGES2,PTGES2-AS1"
+    },
+    {
+      "id": "20kb_afr10_ge42_chr13_105866000",
+      "grp": "P1_Den34",
+      "span_kb": 15.5,
+      "pooled_af": 0.12980769230769232,
+      "af_var": 0.006491059566889987,
+      "af_min": 0.0625,
+      "af_max": 0.25,
+      "hudson_fst": 0.008496015158738192,
+      "wc_fst": 0.01788742142706772,
+      "afs": {
+        "San": 0.25,
+        "Mbuti": 0.0769,
+        "Biaka": 0.2273,
+        "Mandenka": 0.0682,
+        "Yoruba": 0.0909,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.004830647962699721,
+      "null_hudson_p_upper": 0.3188405797101449,
+      "hudson_excess_over_null_median": 0.013326663121437913,
+      "ch": "13",
+      "hg19_start": 105866000,
+      "hg19_end": 105886000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr8_122192000",
+      "grp": "P1_Den34",
+      "span_kb": 33.0,
+      "pooled_af": 0.07211538461538461,
+      "af_var": 0.0040937991932310114,
+      "af_min": 0.0,
+      "af_max": 0.18181818181818182,
+      "hudson_fst": 0.04368508392360775,
+      "wc_fst": 0.04482503115387217,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0,
+        "Biaka": 0.0227,
+        "Mandenka": 0.0909,
+        "Yoruba": 0.1818,
+        "BantuKenya": 0.0455,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.00259357292325198,
+      "null_hudson_p_upper": 0.0704647676161919,
+      "hudson_excess_over_null_median": 0.04627865684685973,
+      "ch": "8",
+      "hg19_start": 122192000,
+      "hg19_end": 122226000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr8_144574000",
+      "grp": "P1_Den34",
+      "span_kb": 33.0,
+      "pooled_af": 0.14903846153846154,
+      "af_var": 0.00681946319511879,
+      "af_min": 0.0,
+      "af_max": 0.2692307692307692,
+      "hudson_fst": 0.009461216380511922,
+      "wc_fst": 0.006477128708758135,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.2692,
+        "Biaka": 0.1136,
+        "Mandenka": 0.1364,
+        "Yoruba": 0.1818,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.005447963098899358,
+      "null_hudson_p_upper": 0.3118440779610195,
+      "hudson_excess_over_null_median": 0.01490917947941128,
+      "ch": "8",
+      "hg19_start": 144574000,
+      "hg19_end": 144608000,
+      "genes_overlap": [
+        "SNORD149",
+        "ZC3H3"
+      ],
+      "protein_coding_overlap": [
+        "ZC3H3"
+      ],
+      "genes_within_50kb": [
+        "GSDMD",
+        "LOC100310756",
+        "MROH6",
+        "NAPRT"
+      ],
+      "flags": [],
+      "catalog_genes": "SNORD149,ZC3H3"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr6_94378000",
+      "grp": "P1_Den34",
+      "span_kb": 32.1,
+      "pooled_af": 0.1201923076923077,
+      "af_var": 0.018087429882665897,
+      "af_min": 0.038461538461538464,
+      "af_max": 0.4166666666666667,
+      "hudson_fst": 0.08514770962436631,
+      "wc_fst": 0.0785022521145038,
+      "afs": {
+        "San": 0.4167,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0455,
+        "Mandenka": 0.1818,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.004617592056278089,
+      "null_hudson_p_upper": 0.0069965017491254375,
+      "hudson_excess_over_null_median": 0.0897653016806444,
+      "ch": "6",
+      "hg19_start": 94378000,
+      "hg19_end": 94412000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "TSG1"
+      ],
+      "flags": [],
+      "catalog_genes": "TSG1"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr17_14566000",
+      "grp": "P1_Den34",
+      "span_kb": 32.3,
+      "pooled_af": 0.04326923076923077,
+      "af_var": 0.004729681740171251,
+      "af_min": 0.0,
+      "af_max": 0.16666666666666666,
+      "hudson_fst": 0.044508959961097896,
+      "wc_fst": 0.06245800623972336,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.0769,
+        "Biaka": 0.1136,
+        "Mandenka": 0.0,
+        "Yoruba": 0.0,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.0031438885795688014,
+      "null_hudson_p_upper": 0.03948025987006497,
+      "hudson_excess_over_null_median": 0.0476528485406667,
+      "ch": "17",
+      "hg19_start": 14566000,
+      "hg19_end": 14600000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr3_164696000",
+      "grp": "P1_Den34",
+      "span_kb": 22.7,
+      "pooled_af": 0.19230769230769232,
+      "af_var": 0.008807917024700242,
+      "af_min": 0.06818181818181818,
+      "af_max": 0.29545454545454547,
+      "hudson_fst": 0.01922093803971148,
+      "wc_fst": 0.028085868475664896,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.1154,
+        "Biaka": 0.0682,
+        "Mandenka": 0.2955,
+        "Yoruba": 0.2727,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.25
+      },
+      "null_hudson_median": -0.005353914002868658,
+      "null_hudson_p_upper": 0.21389305347326337,
+      "hudson_excess_over_null_median": 0.02457485204258014,
+      "ch": "3",
+      "hg19_start": 164696000,
+      "hg19_end": 164730000,
+      "genes_overlap": [
+        "SI"
+      ],
+      "protein_coding_overlap": [
+        "SI"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "SI"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr8_13684000",
+      "grp": "P1_Den34",
+      "span_kb": 27.7,
+      "pooled_af": 0.07692307692307693,
+      "af_var": 0.0028810059404464996,
+      "af_min": 0.0,
+      "af_max": 0.13636363636363635,
+      "hudson_fst": 0.01739572811863784,
+      "wc_fst": -0.0035544131023028717,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0682,
+        "Mandenka": 0.1136,
+        "Yoruba": 0.0909,
+        "BantuKenya": 0.1364,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.0030121092168640595,
+      "null_hudson_p_upper": 0.21189405297351324,
+      "hudson_excess_over_null_median": 0.0204078373355019,
+      "ch": "8",
+      "hg19_start": 13684000,
+      "hg19_end": 13718000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr11_452000",
+      "grp": "P1_Den34",
+      "span_kb": 31.8,
+      "pooled_af": 0.10576923076923077,
+      "af_var": 0.008382706672697932,
+      "af_min": 0.0,
+      "af_max": 0.25,
+      "hudson_fst": 0.023421301824349653,
+      "wc_fst": 0.04800518490763235,
+      "afs": {
+        "San": 0.25,
+        "Mbuti": 0.1923,
+        "Biaka": 0.1591,
+        "Mandenka": 0.0,
+        "Yoruba": 0.0682,
+        "BantuKenya": 0.0455,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.004590376688791028,
+      "null_hudson_p_upper": 0.1549225387306347,
+      "hudson_excess_over_null_median": 0.02801167851314068,
+      "ch": "11",
+      "hg19_start": 452000,
+      "hg19_end": 486000,
+      "genes_overlap": [
+        "PTDSS2"
+      ],
+      "protein_coding_overlap": [
+        "PTDSS2"
+      ],
+      "genes_within_50kb": [
+        "ANO9",
+        "HRAS",
+        "PKP3",
+        "RNH1",
+        "SIGIRR"
+      ],
+      "flags": [],
+      "catalog_genes": "ANO9,PTDSS2,RNH1"
+    },
+    {
+      "id": "20kb_afr10_ge42_chr19_12778000",
+      "grp": "P1_Nea20",
+      "span_kb": 17.2,
+      "pooled_af": 0.14903846153846154,
+      "af_var": 0.0072566443851408875,
+      "af_min": 0.045454545454545456,
+      "af_max": 0.2692307692307692,
+      "hudson_fst": 0.01925360757334753,
+      "wc_fst": 0.03306103878816858,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.2692,
+        "Biaka": 0.1364,
+        "Mandenka": 0.25,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.0909,
+        "BantuSouthAfrica": 0.125
+      },
+      "null_hudson_median": -0.0043683235010422376,
+      "null_hudson_p_upper": 0.21639180409795103,
+      "hudson_excess_over_null_median": 0.02362193107438977,
+      "ch": "19",
+      "hg19_start": 12778000,
+      "hg19_end": 12798000,
+      "genes_overlap": [
+        "DHPS",
+        "WDR83",
+        "WDR83OS"
+      ],
+      "protein_coding_overlap": [
+        "DHPS",
+        "WDR83",
+        "WDR83OS"
+      ],
+      "genes_within_50kb": [
+        "FBXW9",
+        "GET3",
+        "GNG14",
+        "MAN2B1",
+        "SNORD135",
+        "SNORD41",
+        "TNPO2",
+        "TRIR",
+        "ZNF791"
+      ],
+      "flags": [],
+      "catalog_genes": "DHPS,FBXW9,GNG14,MAN2B1,SNORD135"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr9_89516000",
+      "grp": "P1_Nea20",
+      "span_kb": 29.6,
+      "pooled_af": 0.04807692307692308,
+      "af_var": 0.016261131181367197,
+      "af_min": 0.0,
+      "af_max": 0.3333333333333333,
+      "hudson_fst": 0.1423810998856271,
+      "wc_fst": 0.15927086005573912,
+      "afs": {
+        "San": 0.3333,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0,
+        "Mandenka": 0.0,
+        "Yoruba": 0.0455,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.002815956999517987,
+      "null_hudson_p_upper": 0.0004997501249375312,
+      "hudson_excess_over_null_median": 0.1451970568851451,
+      "ch": "9",
+      "hg19_start": 89516000,
+      "hg19_end": 89550000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "GAS1",
+        "GAS1RR"
+      ],
+      "flags": [],
+      "catalog_genes": "GAS1,GAS1RR"
+    },
+    {
+      "id": "20kb_afr10_ge42_chr11_134122000",
+      "grp": "P1_Nea20",
+      "span_kb": 17.2,
+      "pooled_af": 0.14903846153846154,
+      "af_var": 0.0017350832200045485,
+      "af_min": 0.07692307692307693,
+      "af_max": 0.1875,
+      "hudson_fst": -0.032517463189672226,
+      "wc_fst": -0.02215357468057924,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.0769,
+        "Biaka": 0.1136,
+        "Mandenka": 0.1591,
+        "Yoruba": 0.1818,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.004176921822551367,
+      "null_hudson_p_upper": 0.9395302348825587,
+      "hudson_excess_over_null_median": -0.02834054136712086,
+      "ch": "11",
+      "hg19_start": 134122000,
+      "hg19_end": 134142000,
+      "genes_overlap": [
+        "ACAD8",
+        "THYN1"
+      ],
+      "protein_coding_overlap": [
+        "ACAD8",
+        "THYN1"
+      ],
+      "genes_within_50kb": [
+        "GLB1L3",
+        "NCAPD3",
+        "VPS26B"
+      ],
+      "flags": [
+        "ACAD8:metabolic"
+      ],
+      "catalog_genes": "ACAD8,GLB1L3,THYN1,VPS26B"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr10_115422000",
+      "grp": "P1_Nea20",
+      "span_kb": 14.2,
+      "pooled_af": 0.3317307692307692,
+      "af_var": 0.015536622589725733,
+      "af_min": 0.1875,
+      "af_max": 0.5769230769230769,
+      "hudson_fst": 0.0279238273601369,
+      "wc_fst": 0.029071286153845393,
+      "afs": {
+        "San": 0.3333,
+        "Mbuti": 0.5769,
+        "Biaka": 0.3636,
+        "Mandenka": 0.3182,
+        "Yoruba": 0.2273,
+        "BantuKenya": 0.3182,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.0055277642009336535,
+      "null_hudson_p_upper": 0.14642678660669664,
+      "hudson_excess_over_null_median": 0.033451591561070554,
+      "ch": "10",
+      "hg19_start": 115422000,
+      "hg19_end": 115456000,
+      "genes_overlap": [
+        "CASP7",
+        "NRAP"
+      ],
+      "protein_coding_overlap": [
+        "CASP7",
+        "NRAP"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "CASP7,NRAP"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr8_39868000",
+      "grp": "P1_Nea20",
+      "span_kb": 30.3,
+      "pooled_af": 0.14423076923076922,
+      "af_var": 0.004974595747104489,
+      "af_min": 0.038461538461538464,
+      "af_max": 0.22727272727272727,
+      "hudson_fst": -0.006871268900042333,
+      "wc_fst": 0.005269130531394184,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0682,
+        "Mandenka": 0.1591,
+        "Yoruba": 0.2045,
+        "BantuKenya": 0.2273,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.004351161109496562,
+      "null_hudson_p_upper": 0.5427286356821589,
+      "hudson_excess_over_null_median": -0.002520107790545771,
+      "ch": "8",
+      "hg19_start": 39868000,
+      "hg19_end": 39902000,
+      "genes_overlap": [
+        "IDO2"
+      ],
+      "protein_coding_overlap": [
+        "IDO2"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "IDO2"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr2_130464000",
+      "grp": "P1_Nea20",
+      "span_kb": 32.3,
+      "pooled_af": 0.04807692307692308,
+      "af_var": 0.0018693427784336877,
+      "af_min": 0.0,
+      "af_max": 0.09090909090909091,
+      "hudson_fst": 0.03712263469594098,
+      "wc_fst": 0.009908254616080754,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0,
+        "Biaka": 0.0455,
+        "Mandenka": 0.0909,
+        "Yoruba": 0.0909,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.002803114075679459,
+      "null_hudson_p_upper": 0.06296851574212893,
+      "hudson_excess_over_null_median": 0.03992574877162044,
+      "ch": "2",
+      "hg19_start": 130464000,
+      "hg19_end": 130498000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr4_58564000",
+      "grp": "P1_Nea20",
+      "span_kb": 18.0,
+      "pooled_af": 0.28846153846153844,
+      "af_var": 0.0192803990880914,
+      "af_min": 0.0,
+      "af_max": 0.36363636363636365,
+      "hudson_fst": 0.0698147377117741,
+      "wc_fst": 0.025524931766401485,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.1154,
+        "Biaka": 0.3636,
+        "Mandenka": 0.3182,
+        "Yoruba": 0.3636,
+        "BantuKenya": 0.3182,
+        "BantuSouthAfrica": 0.25
+      },
+      "null_hudson_median": -0.005788513784655148,
+      "null_hudson_p_upper": 0.0239880059970015,
+      "hudson_excess_over_null_median": 0.07560325149642924,
+      "ch": "4",
+      "hg19_start": 58564000,
+      "hg19_end": 58598000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr16_12306000",
+      "grp": "P1_Nea20",
+      "span_kb": 32.9,
+      "pooled_af": 0.17307692307692307,
+      "af_var": 0.019336023460804933,
+      "af_min": 0.045454545454545456,
+      "af_max": 0.46153846153846156,
+      "hudson_fst": 0.08063280473277103,
+      "wc_fst": 0.09369064202721758,
+      "afs": {
+        "San": 0.25,
+        "Mbuti": 0.4615,
+        "Biaka": 0.1364,
+        "Mandenka": 0.0682,
+        "Yoruba": 0.1818,
+        "BantuKenya": 0.0455,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.005795031468966257,
+      "null_hudson_p_upper": 0.01249375312343828,
+      "hudson_excess_over_null_median": 0.08642783620173729,
+      "ch": "16",
+      "hg19_start": 12306000,
+      "hg19_end": 12340000,
+      "genes_overlap": [
+        "SNX29"
+      ],
+      "protein_coding_overlap": [
+        "SNX29"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "SNX29"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr1_249160000",
+      "grp": "P1_Nea20",
+      "span_kb": 28.1,
+      "pooled_af": 0.18269230769230768,
+      "af_var": 0.012489077065126012,
+      "af_min": 0.0,
+      "af_max": 0.3409090909090909,
+      "hudson_fst": 0.05696730432876837,
+      "wc_fst": 0.0504793593721617,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.1538,
+        "Biaka": 0.1364,
+        "Mandenka": 0.3409,
+        "Yoruba": 0.1136,
+        "BantuKenya": 0.2727,
+        "BantuSouthAfrica": 0.125
+      },
+      "null_hudson_median": -0.00593840974414778,
+      "null_hudson_p_upper": 0.041979010494752625,
+      "hudson_excess_over_null_median": 0.06290571407291615,
+      "ch": "1",
+      "hg19_start": 249160000,
+      "hg19_end": 249194000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "MIR3124",
+        "PGBD2",
+        "SH3BP5L",
+        "ZNF672",
+        "ZNF692"
+      ],
+      "flags": [],
+      "catalog_genes": "PGBD2,ZNF672,ZNF692"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr12_3210000",
+      "grp": "P1_Nea20",
+      "span_kb": 33.4,
+      "pooled_af": 0.0673076923076923,
+      "af_var": 0.003805771370238154,
+      "af_min": 0.0,
+      "af_max": 0.18181818181818182,
+      "hudson_fst": 0.02085785396000988,
+      "wc_fst": 0.021063726654728956,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0769,
+        "Biaka": 0.0,
+        "Mandenka": 0.0909,
+        "Yoruba": 0.0682,
+        "BantuKenya": 0.1818,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.004484537204597426,
+      "null_hudson_p_upper": 0.14992503748125938,
+      "hudson_excess_over_null_median": 0.025342391164607306,
+      "ch": "12",
+      "hg19_start": 3210000,
+      "hg19_end": 3244000,
+      "genes_overlap": [
+        "TSPAN9"
+      ],
+      "protein_coding_overlap": [
+        "TSPAN9"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "TSPAN9"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr8_115920000",
+      "grp": "P1_Nea20",
+      "span_kb": 29.1,
+      "pooled_af": 0.28846153846153844,
+      "af_var": 0.03077057218228547,
+      "af_min": 0.038461538461538464,
+      "af_max": 0.5833333333333334,
+      "hudson_fst": 0.10079355955352141,
+      "wc_fst": 0.07663079221251544,
+      "afs": {
+        "San": 0.5833,
+        "Mbuti": 0.0385,
+        "Biaka": 0.1818,
+        "Mandenka": 0.3864,
+        "Yoruba": 0.3636,
+        "BantuKenya": 0.2273,
+        "BantuSouthAfrica": 0.375
+      },
+      "null_hudson_median": -0.0063449798239878785,
+      "null_hudson_p_upper": 0.00399800099950025,
+      "hudson_excess_over_null_median": 0.10713853937750929,
+      "ch": "8",
+      "hg19_start": 115920000,
+      "hg19_end": 115954000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr14_24228000",
+      "grp": "P1_Nea20",
+      "span_kb": 33.5,
+      "pooled_af": 0.057692307692307696,
+      "af_var": 0.002555573796832538,
+      "af_min": 0.0,
+      "af_max": 0.13636363636363635,
+      "hudson_fst": 0.020190959259263494,
+      "wc_fst": -0.0023969533461416096,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0682,
+        "Mandenka": 0.0909,
+        "Yoruba": 0.0227,
+        "BantuKenya": 0.1364,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.003100259980749389,
+      "null_hudson_p_upper": 0.1774112943528236,
+      "hudson_excess_over_null_median": 0.023291219240012883,
+      "ch": "14",
+      "hg19_start": 24228000,
+      "hg19_end": 24262000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr2_200400000",
+      "grp": "P1_Nea20",
+      "span_kb": 33.9,
+      "pooled_af": 0.17307692307692307,
+      "af_var": 0.008162437795304928,
+      "af_min": 0.0,
+      "af_max": 0.2727272727272727,
+      "hudson_fst": 0.02704324196667781,
+      "wc_fst": 0.008609716150229001,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.1538,
+        "Biaka": 0.2273,
+        "Mandenka": 0.1591,
+        "Yoruba": 0.1818,
+        "BantuKenya": 0.2727,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.005729074368686478,
+      "null_hudson_p_upper": 0.15292353823088456,
+      "hudson_excess_over_null_median": 0.03277231633536429,
+      "ch": "2",
+      "hg19_start": 200400000,
+      "hg19_end": 200434000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "LINC01877"
+      ],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    },
+    {
+      "id": "34kb_afr08_ge65_chr19_13910000",
+      "grp": "P1_Nea20",
+      "span_kb": 23.0,
+      "pooled_af": 0.07692307692307693,
+      "af_var": 0.0032483329850025652,
+      "af_min": 0.0,
+      "af_max": 0.16666666666666666,
+      "hudson_fst": -0.009822258993712063,
+      "wc_fst": 0.012866372702596628,
+      "afs": {
+        "San": 0.1667,
+        "Mbuti": 0.1154,
+        "Biaka": 0.0455,
+        "Mandenka": 0.0,
+        "Yoruba": 0.1364,
+        "BantuKenya": 0.0909,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.002616176030893434,
+      "null_hudson_p_upper": 0.6351824087956022,
+      "hudson_excess_over_null_median": -0.007206082962818629,
+      "ch": "19",
+      "hg19_start": 13910000,
+      "hg19_end": 13944000,
+      "genes_overlap": [
+        "ZSWIM4"
+      ],
+      "protein_coding_overlap": [
+        "ZSWIM4"
+      ],
+      "genes_within_50kb": [
+        "C19orf53",
+        "C19orf57",
+        "CCDC130",
+        "LOC284454",
+        "MIR181C",
+        "MIR181D",
+        "MIR23A",
+        "MIR24-2",
+        "MIR27A",
+        "MRI1",
+        "NANOS3"
+      ],
+      "flags": [],
+      "catalog_genes": "C19orf53,LOC284454,MIR23A,MIR24-2,MIR27A"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr11_574000",
+      "grp": "P1_Nea20",
+      "span_kb": 28.8,
+      "pooled_af": 0.14903846153846154,
+      "af_var": 0.03488580245026924,
+      "af_min": 0.045454545454545456,
+      "af_max": 0.5833333333333334,
+      "hudson_fst": 0.18185526134264074,
+      "wc_fst": 0.11446964973996296,
+      "afs": {
+        "San": 0.5833,
+        "Mbuti": 0.0769,
+        "Biaka": 0.0909,
+        "Mandenka": 0.2273,
+        "Yoruba": 0.0909,
+        "BantuKenya": 0.0455,
+        "BantuSouthAfrica": 0.1875
+      },
+      "null_hudson_median": -0.005080931241321734,
+      "null_hudson_p_upper": 0.0004997501249375312,
+      "hudson_excess_over_null_median": 0.18693619258396246,
+      "ch": "11",
+      "hg19_start": 574000,
+      "hg19_end": 608000,
+      "genes_overlap": [
+        "LOC143666",
+        "PHRF1"
+      ],
+      "protein_coding_overlap": [
+        "LOC143666",
+        "PHRF1"
+      ],
+      "genes_within_50kb": [
+        "CDHR5",
+        "DEAF1",
+        "DRD4",
+        "HRAS",
+        "IRF7",
+        "LMNTD2",
+        "LMNTD2-AS1",
+        "LRRC56",
+        "MIR210",
+        "MIR210HG",
+        "RASSF7",
+        "SCT"
+      ],
+      "flags": [],
+      "catalog_genes": "CDHR5,IRF7,LMNTD2,LMNTD2-AS1,LOC143666"
+    },
+    {
+      "id": "20kb_afr10_ge42_chr4_21040000",
+      "grp": "P1_Nea20",
+      "span_kb": 19.4,
+      "pooled_af": 0.11057692307692307,
+      "af_var": 0.00720210551394992,
+      "af_min": 0.0,
+      "af_max": 0.25,
+      "hudson_fst": 0.04335011252046079,
+      "wc_fst": 0.04959603485124779,
+      "afs": {
+        "San": 0.0833,
+        "Mbuti": 0.1538,
+        "Biaka": 0.0227,
+        "Mandenka": 0.25,
+        "Yoruba": 0.1136,
+        "BantuKenya": 0.0,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.0038397159925330692,
+      "null_hudson_p_upper": 0.05547226386806597,
+      "hudson_excess_over_null_median": 0.04718982851299386,
+      "ch": "4",
+      "hg19_start": 21040000,
+      "hg19_end": 21060000,
+      "genes_overlap": [
+        "KCNIP4"
+      ],
+      "protein_coding_overlap": [
+        "KCNIP4"
+      ],
+      "genes_within_50kb": [],
+      "flags": [],
+      "catalog_genes": "KCNIP4"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr7_148796000",
+      "grp": "P1_Nea20",
+      "span_kb": 32.7,
+      "pooled_af": 0.1875,
+      "af_var": 0.011494032992066208,
+      "af_min": 0.0625,
+      "af_max": 0.3333333333333333,
+      "hudson_fst": 0.0351187993597784,
+      "wc_fst": 0.0299774047252896,
+      "afs": {
+        "San": 0.3333,
+        "Mbuti": 0.1154,
+        "Biaka": 0.3182,
+        "Mandenka": 0.1591,
+        "Yoruba": 0.1818,
+        "BantuKenya": 0.0909,
+        "BantuSouthAfrica": 0.0625
+      },
+      "null_hudson_median": -0.005641758624693621,
+      "null_hudson_p_upper": 0.11294352823588207,
+      "hudson_excess_over_null_median": 0.04076055798447202,
+      "ch": "7",
+      "hg19_start": 148796000,
+      "hg19_end": 148830000,
+      "genes_overlap": [
+        "ZNF398",
+        "ZNF425"
+      ],
+      "protein_coding_overlap": [
+        "ZNF398",
+        "ZNF425"
+      ],
+      "genes_within_50kb": [
+        "ZNF786"
+      ],
+      "flags": [],
+      "catalog_genes": "ZNF398,ZNF425,ZNF786"
+    },
+    {
+      "id": "34kb_afr10_ge50_chr18_63340000",
+      "grp": "P1_Nea20",
+      "span_kb": 31.2,
+      "pooled_af": 0.10576923076923077,
+      "af_var": 0.005575281361994648,
+      "af_min": 0.0,
+      "af_max": 0.20454545454545456,
+      "hudson_fst": 0.04823465559179492,
+      "wc_fst": 0.018989699126800527,
+      "afs": {
+        "San": 0.0,
+        "Mbuti": 0.0385,
+        "Biaka": 0.0909,
+        "Mandenka": 0.1364,
+        "Yoruba": 0.2045,
+        "BantuKenya": 0.0909,
+        "BantuSouthAfrica": 0.0
+      },
+      "null_hudson_median": -0.003640909811495515,
+      "null_hudson_p_upper": 0.04897551224387806,
+      "hudson_excess_over_null_median": 0.051875565403290434,
+      "ch": "18",
+      "hg19_start": 63340000,
+      "hg19_end": 63374000,
+      "genes_overlap": [],
+      "protein_coding_overlap": [],
+      "genes_within_50kb": [
+        "CDH7"
+      ],
+      "flags": [],
+      "catalog_genes": "intergenic"
+    }
+  ]
+}

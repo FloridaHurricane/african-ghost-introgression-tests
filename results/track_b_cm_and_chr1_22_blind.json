@@ -1,0 +1,294 @@
+{
+  "track": "B",
+  "downloads_bytes": 0,
+  "background": {
+    "genomewide_34kb_windows_n": 82121,
+    "median_cM_per_Mb": 0.4752,
+    "mean_cM_per_Mb": 1.2698,
+    "p10": 0.0448,
+    "p90": 3.815,
+    "map": "HapMap II GRCh37 (lifted), paper2_checks/recomb_map"
+  },
+  "recomb_calibration": {
+    "REAL_DEEP_35": {
+      "n": 35,
+      "median_kb": 32.88,
+      "median_cM": 0.02068,
+      "median_cM_per_Mb": 0.5062,
+      "mean_cM_per_Mb": 0.8554,
+      "n_rate_zero": 0,
+      "length_matched_bg_n": 7000,
+      "length_matched_bg_median_cM_per_Mb": 0.4651,
+      "length_matched_bg_mean_cM_per_Mb": 1.2201,
+      "ratio_median_rate_stretch_over_bg": 1.088,
+      "mannwhitney_p_two_sided": 0.5519139874427292,
+      "ks_p": 0.04341967650799235,
+      "frac_below_bg_median": 0.457,
+      "frac_below_10th_pct_bg": 0.0,
+      "median_bg_percentile_34kb": 51.4,
+      "max_abs_diff_vs_stored_new_cm_strict": 0.0
+    },
+    "uncensored_54": {
+      "n": 54,
+      "median_kb": 36.06,
+      "median_cM": 0.02153,
+      "median_cM_per_Mb": 0.5401,
+      "mean_cM_per_Mb": 0.8212,
+      "n_rate_zero": 0,
+      "length_matched_bg_n": 10800,
+      "length_matched_bg_median_cM_per_Mb": 0.4856,
+      "length_matched_bg_mean_cM_per_Mb": 1.2268,
+      "ratio_median_rate_stretch_over_bg": 1.112,
+      "mannwhitney_p_two_sided": 0.5894676178413989,
+      "ks_p": 0.011230903627434063,
+      "frac_below_bg_median": 0.463,
+      "frac_below_10th_pct_bg": 0.0,
+      "median_bg_percentile_34kb": 52.8,
+      "max_abs_diff_vs_stored_new_cm_strict": 0.0
+    },
+    "HGDP_intact_50": {
+      "n": 50,
+      "median_kb": 34.0,
+      "median_cM": 0.01113,
+      "median_cM_per_Mb": 0.3275,
+      "mean_cM_per_Mb": 1.0211,
+      "n_rate_zero": 0,
+      "length_matched_bg_n": 10000,
+      "length_matched_bg_median_cM_per_Mb": 0.456,
+      "length_matched_bg_mean_cM_per_Mb": 1.2667,
+      "ratio_median_rate_stretch_over_bg": 0.718,
+      "mannwhitney_p_two_sided": 0.8927278487911228,
+      "ks_p": 0.2522690542513323,
+      "frac_below_bg_median": 0.62,
+      "frac_below_10th_pct_bg": 0.04,
+      "median_bg_percentile_34kb": 41.5
+    },
+    "NYGC30x_top10_GRCh37spans": {
+      "n": 10,
+      "median_kb": 140.15,
+      "median_cM": 0.05232,
+      "median_cM_per_Mb": 0.2161,
+      "mean_cM_per_Mb": 0.3964,
+      "n_rate_zero": 0,
+      "length_matched_bg_n": 2000,
+      "length_matched_bg_median_cM_per_Mb": 0.8183,
+      "length_matched_bg_mean_cM_per_Mb": 1.1344,
+      "ratio_median_rate_stretch_over_bg": 0.264,
+      "mannwhitney_p_two_sided": 0.01662050640245638,
+      "ks_p": 0.018772884459986133,
+      "frac_below_bg_median": 0.9,
+      "frac_below_10th_pct_bg": 0.0,
+      "median_bg_percentile_34kb": 32.4
+    },
+    "NYGC30x_top10_validated_ge100kb": {
+      "n": 8,
+      "rates_cM_per_Mb": {
+        "chr4:64.78": 0.1713,
+        "chr8:36.16": 0.0884,
+        "chr7:138.18": 0.3487,
+        "chr8:95.70": 0.6656,
+        "chr3:167.97": 0.2036,
+        "chr3:19.27": 0.5876,
+        "chr2:190.37": 1.3247,
+        "chr1:101.11": 0.2287
+      },
+      "median_cM_per_Mb": 0.2887,
+      "median_cM": 0.05883
+    }
+  },
+  "blind_scan": {
+    "scope": "chr19-22 ONLY (the only chromosomes with Part 3B blind-scan output on disk)",
+    "chr1_18_status": "NOT RUN: 1000G chr1-18 VCFs and archaic VCFs for chr1-18 are not on disk; Paper 2 streamed them (1.78 GB archaic download for chr19-22 alone), which exceeds the 50 MB download cap",
+    "ALL_no_OOA_filter": {
+      "n_blocks": 385,
+      "Den_only": 47,
+      "Vin_only": 34,
+      "ratio": 1.382,
+      "binom_p_two_sided": 0.18207674694084314,
+      "clopper_pearson_95CI_ratio": [
+        0.87,
+        2.216
+      ]
+    },
+    "AFR_private_med_ooa_le_1.5pct": {
+      "n_blocks": 214,
+      "Den_only": 28,
+      "Vin_only": 20,
+      "ratio": 1.4,
+      "binom_p_two_sided": 0.31232680747326935,
+      "clopper_pearson_95CI_ratio": [
+        0.761,
+        2.622
+      ]
+    },
+    "OOA_present_med_ooa_gt_1.5pct": {
+      "n_blocks": 171,
+      "Den_only": 19,
+      "Vin_only": 14,
+      "ratio": 1.357,
+      "binom_p_two_sided": 0.48685024166479707,
+      "clopper_pearson_95CI_ratio": [
+        0.645,
+        2.925
+      ]
+    },
+    "per_chrom": {
+      "19": {
+        "n_blocks": 108,
+        "Den_only": 10,
+        "Vin_only": 9,
+        "ratio": 1.111,
+        "binom_p_two_sided": 1.0,
+        "clopper_pearson_95CI_ratio": [
+          0.406,
+          3.09
+        ]
+      },
+      "20": {
+        "n_blocks": 130,
+        "Den_only": 19,
+        "Vin_only": 11,
+        "ratio": 1.727,
+        "binom_p_two_sided": 0.20048842206597334,
+        "clopper_pearson_95CI_ratio": [
+          0.781,
+          4.018
+        ]
+      },
+      "21": {
+        "n_blocks": 95,
+        "Den_only": 13,
+        "Vin_only": 11,
+        "ratio": 1.182,
+        "binom_p_two_sided": 0.8388197422027588,
+        "clopper_pearson_95CI_ratio": [
+          0.489,
+          2.913
+        ]
+      },
+      "22": {
+        "n_blocks": 52,
+        "Den_only": 5,
+        "Vin_only": 3,
+        "ratio": 1.667,
+        "binom_p_two_sided": 0.7265625,
+        "clopper_pearson_95CI_ratio": [
+          0.324,
+          10.732
+        ]
+      }
+    },
+    "paper2_reference": {
+      "chroms": [
+        "22",
+        "21",
+        "20",
+        "19"
+      ],
+      "elapsed_sec": 643.9,
+      "archaic_dl_mb": 1778.9,
+      "total_blocks": 385,
+      "per_chrom": {
+        "22": {
+          "ch": "22",
+          "n_blocks": 52,
+          "all_Den": 5,
+          "all_Vin": 3,
+          "priv_Den": 4,
+          "priv_Vin": 1,
+          "ooa_gt15_Den": 1,
+          "ooa_gt15_Vin": 2,
+          "archaic_dl_mb": 267.86,
+          "elapsed_sec": 285.2
+        },
+        "21": {
+          "ch": "21",
+          "n_blocks": 95,
+          "all_Den": 13,
+          "all_Vin": 11,
+          "priv_Den": 6,
+          "priv_Vin": 6,
+          "ooa_gt15_Den": 7,
+          "ooa_gt15_Vin": 5,
+          "archaic_dl_mb": 422.81,
+          "elapsed_sec": 395.2
+        },
+        "20": {
+          "ch": "20",
+          "n_blocks": 130,
+          "all_Den": 19,
+          "all_Vin": 11,
+          "priv_Den": 11,
+          "priv_Vin": 7,
+          "ooa_gt15_Den": 8,
+          "ooa_gt15_Vin": 4,
+          "archaic_dl_mb": 675.88,
+          "elapsed_sec": 642.9
+        },
+        "19": {
+          "ch": "19",
+          "n_blocks": 108,
+          "all_Den": 10,
+          "all_Vin": 9,
+          "priv_Den": 7,
+          "priv_Vin": 6,
+          "ooa_gt15_Den": 3,
+          "ooa_gt15_Vin": 3,
+          "archaic_dl_mb": 412.35,
+          "elapsed_sec": 580.4
+        }
+      },
+      "ALL_no_OOA_filter": {
+        "Den_only": 47,
+        "Vin_only": 34,
+        "ratio": 1.38,
+        "binom_p": 0.182077,
+        "Den_med_ooa": 0.002,
+        "Vin_med_ooa": 0.004
+      },
+      "AFR_private_OOA_le_1.5pct": {
+        "Den_only": 28,
+        "Vin_only": 20,
+        "ratio": 1.4,
+        "binom_p": 0.312327,
+        "Den_med_ooa": 0.001,
+        "Vin_med_ooa": 0.0
+      },
+      "OOA_gt_1.5pct_filtered_out": {
+        "Den_only": 19,
+        "Vin_only": 14,
+        "ratio": 1.36,
+        "binom_p": 0.48685,
+        "Den_med_ooa": 0.1111,
+        "Vin_med_ooa": 0.1004
+      }
+    },
+    "pre_split_archaic_Ne_null": {
+      "range": "1.13:1 (homozygous-block) to 1.59:1 (diploid-block)",
+      "source": "paper2_draft/tables/Table_S2_Part4_Simulations.tsv model B_realistic_Ne"
+    },
+    "reproduces_paper2": true,
+    "ratio_inside_null_1.13_1.59": true
+  },
+  "paper1_genomewide_catalog_context": {
+    "note": "Paper 1 verified catalog, chr1-22, OOA-filtered discovery (NOT the blind no-OOA scan); context only",
+    "verdict_counts": {
+      "Verified-Denisovan-derived": 34,
+      "Verified-Both-archaic": 15,
+      "Verified-Deep-Ghost": 7,
+      "Neanderthal-closer-ancestral/mixed": 10,
+      "Denisovan-closer-ancestral/mixed": 8,
+      "SegDup-artifact": 5,
+      "Verified-Neanderthal-derived": 20,
+      "Shallow-after-dHC": 2
+    },
+    "Den_only": 34,
+    "Nea_only": 20,
+    "ratio": 1.7,
+    "binom_p_two_sided": 0.0759047294891014,
+    "clopper_pearson_95CI_ratio": [
+      0.951,
+      3.117
+    ]
+  }
+}

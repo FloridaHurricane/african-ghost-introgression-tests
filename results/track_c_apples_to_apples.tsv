@@ -1,0 +1,139 @@
+comparison	statistic	model	n_emp	n_sim	median_emp	median_sim	ks_p	mannwhitney_p	cliffs_delta_emp_vs_sim
+Mode 2 (unphased-mirror defining SNPs)	pi_within	ModelA_ghost_pulse_120ka	50	523	0.02841	0.02709	0.08201796148512659	0.7599211143907412	0.0259
+Mode 2 (unphased-mirror defining SNPs)	pi_within	ModelB_weak_stems_1.2Ma	50	346	0.02841	0.04826	0.0006481816712741636	0.003963441917881034	-0.2517
+Mode 2 (unphased-mirror defining SNPs)	pi_within	ModelB2_weak_stems_m1e-4	50	255	0.02841	0.03454	0.06038163800526006	0.22227049815048516	-0.1089
+Mode 2 (unphased-mirror defining SNPs)	dxy	ModelA_ghost_pulse_120ka	50	523	0.9584	0.96501	0.3948470097901308	0.8402088189599255	-0.0173
+Mode 2 (unphased-mirror defining SNPs)	dxy	ModelB_weak_stems_1.2Ma	50	346	0.9584	0.93808	0.006010675479758634	0.004169465447212761	0.2506
+Mode 2 (unphased-mirror defining SNPs)	dxy	ModelB2_weak_stems_m1e-4	50	255	0.9584	0.95301	0.18317086505984487	0.15064787746474578	0.1286
+Mode 2 (unphased-mirror defining SNPs)	pi_over_dxy	ModelA_ghost_pulse_120ka	50	523	0.03067	0.02885	0.08201796148512659	0.7496311386419968	0.0271
+Mode 2 (unphased-mirror defining SNPs)	pi_over_dxy	ModelB_weak_stems_1.2Ma	50	346	0.03067	0.05163	0.0013929293741416053	0.0032686785711840706	-0.257
+Mode 2 (unphased-mirror defining SNPs)	pi_over_dxy	ModelB2_weak_stems_m1e-4	50	255	0.03067	0.03554	0.06903976604446513	0.21243678028669688	-0.1113
+Mode 2 (unphased-mirror defining SNPs)	san_vs_yor_car	ModelA_ghost_pulse_120ka	29	171	0.01963	0.0405	0.47331279018516986	0.31622080087637017	-0.1155
+Mode 2 (unphased-mirror defining SNPs)	san_vs_yor_car	ModelB_weak_stems_1.2Ma	29	142	0.01963	0.09722	3.0643745739712994e-05	2.6521576017941084e-05	-0.4954
+Mode 2 (unphased-mirror defining SNPs)	san_vs_yor_car	ModelB2_weak_stems_m1e-4	29	132	0.01963	0.03198	0.49073347010146146	0.5550273661264165	-0.0695
+Mode 2 (unphased-mirror defining SNPs)	yor_vs_yor_car	ModelA_ghost_pulse_120ka	45	350	0.0	0.0	0.03500193566567361	0.2396132634762722	-0.0993
+Mode 2 (unphased-mirror defining SNPs)	yor_vs_yor_car	ModelB_weak_stems_1.2Ma	45	235	0.0	0.00789	0.04222921885277484	0.06551188284990493	-0.1639
+Mode 2 (unphased-mirror defining SNPs)	yor_vs_yor_car	ModelB2_weak_stems_m1e-4	45	190	0.0	0.00635	0.02837647224075729	0.06716585364068017	-0.1654
+Mode 2 (unphased-mirror defining SNPs)	san_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	12	78	1.02491	0.73463	0.07867719052906622	0.02885172589794264	0.3942
+Mode 2 (unphased-mirror defining SNPs)	san_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	12	60	1.02491	1.70411	0.35734537088282	0.46824606342495445	-0.1347
+Mode 2 (unphased-mirror defining SNPs)	san_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	12	61	1.02491	0.7425	0.192782704126012	0.10573055363435337	0.2978
+Mode 2 (unphased-mirror defining SNPs)	hg_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	21	78	1.12351	0.73463	0.0019439902468647724	0.015736959415727236	0.3449
+Mode 2 (unphased-mirror defining SNPs)	hg_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	21	60	1.12351	1.70411	0.24768601213386163	0.19965433014554945	-0.1897
+Mode 2 (unphased-mirror defining SNPs)	hg_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	21	61	1.12351	0.7425	0.02959920704000631	0.12825597335782057	0.224
+Mode 3 (unphased-mirror all SNPs)	pi_within	ModelA_ghost_pulse_120ka	50	523	0.00456	0.00686	0.03323755116162433	0.712814849017267	-0.0314
+Mode 3 (unphased-mirror all SNPs)	pi_within	ModelB_weak_stems_1.2Ma	50	346	0.00456	0.01471	3.990772531578194e-08	1.2240925179303587e-06	-0.4243
+Mode 3 (unphased-mirror all SNPs)	pi_within	ModelB2_weak_stems_m1e-4	50	255	0.00456	0.01066	0.00015130957650869646	0.00038303953146408173	-0.3176
+Mode 3 (unphased-mirror all SNPs)	dxy	ModelA_ghost_pulse_120ka	50	523	0.10802	0.23389	3.583770193401712e-53	3.451955938099695e-31	-0.9936
+Mode 3 (unphased-mirror all SNPs)	dxy	ModelB_weak_stems_1.2Ma	50	346	0.10802	0.27458	1.513383164159859e-53	4.2433717072789415e-30	-0.997
+Mode 3 (unphased-mirror all SNPs)	dxy	ModelB2_weak_stems_m1e-4	50	255	0.10802	0.27604	8.247063105677624e-53	5.902080028732485e-29	-0.9989
+Mode 3 (unphased-mirror all SNPs)	pi_over_dxy	ModelA_ghost_pulse_120ka	50	523	0.04021	0.02734	0.0021910610063932082	0.00023789157776975685	0.3135
+Mode 3 (unphased-mirror all SNPs)	pi_over_dxy	ModelB_weak_stems_1.2Ma	50	346	0.04021	0.05716	0.4227093208412866	0.8754994364732838	-0.0138
+Mode 3 (unphased-mirror all SNPs)	pi_over_dxy	ModelB2_weak_stems_m1e-4	50	255	0.04021	0.03785	0.11916114858936351	0.07119093506383051	0.1614
+Mode 3 (unphased-mirror all SNPs)	san_vs_yor_car	ModelA_ghost_pulse_120ka	29	171	0.00597	0.00874	0.00840344150226292	0.18283757292434766	-0.1543
+Mode 3 (unphased-mirror all SNPs)	san_vs_yor_car	ModelB_weak_stems_1.2Ma	29	142	0.00597	0.03521	5.692911371800892e-12	1.8329389094379628e-09	-0.7096
+Mode 3 (unphased-mirror all SNPs)	san_vs_yor_car	ModelB2_weak_stems_m1e-4	29	132	0.00597	0.01353	0.003432101709068763	0.025275451286474508	-0.2654
+Mode 3 (unphased-mirror all SNPs)	yor_vs_yor_car	ModelA_ghost_pulse_120ka	45	350	0.00113	0.00204	0.03707590686695293	0.5945230819521469	-0.047
+Mode 3 (unphased-mirror all SNPs)	yor_vs_yor_car	ModelB_weak_stems_1.2Ma	45	235	0.00113	0.00398	0.007611821248092822	0.16748218552094019	-0.1264
+Mode 3 (unphased-mirror all SNPs)	yor_vs_yor_car	ModelB2_weak_stems_m1e-4	45	190	0.00113	0.00507	0.0019097394297917368	0.06988555414932261	-0.1698
+Mode 3 (unphased-mirror all SNPs)	san_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	21	88	1.08321	0.85371	0.015233546317517343	0.0282667304372995	0.3095
+Mode 3 (unphased-mirror all SNPs)	san_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	21	65	1.08321	2.10698	0.18221225862589482	0.36031885739749336	-0.1341
+Mode 3 (unphased-mirror all SNPs)	san_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	21	72	1.08321	0.96606	0.09305620914733218	0.11506033529207804	0.2275
+Mode 3 (unphased-mirror all SNPs)	hg_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	32	88	1.43284	0.85371	0.03955021214595649	0.01584943045381659	0.2891
+Mode 3 (unphased-mirror all SNPs)	hg_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	32	65	1.43284	2.10698	0.1413343416493885	0.3551971937851033	-0.1163
+Mode 3 (unphased-mirror all SNPs)	hg_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	32	72	1.43284	0.96606	0.16730114111634767	0.06760268595069643	0.2257
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	pi_within	ModelA_ghost_pulse_120ka	28	781	0.02497	0.01882	0.6349616760860253	0.6486940934298067	0.0507
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	pi_within	ModelB_weak_stems_1.2Ma	28	522	0.02497	0.03152	0.006837290389336725	0.005253234529697081	-0.3129
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	pi_within	ModelB2_weak_stems_m1e-4	28	443	0.02497	0.02381	0.4061375464781264	0.33350098854036014	-0.109
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	dxy	ModelA_ghost_pulse_120ka	28	781	0.12213	0.27332	1.6618902547422974e-48	2.325878157126014e-19	-0.9997
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	dxy	ModelB_weak_stems_1.2Ma	28	522	0.12213	0.29888	2.2834793733443595e-47	4.658969730992143e-19	-1.0
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	dxy	ModelB2_weak_stems_m1e-4	28	443	0.12213	0.29545	1.9774979254577165e-45	6.781914820932452e-19	-1.0
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	pi_over_dxy	ModelA_ghost_pulse_120ka	28	781	0.16612	0.0687	4.835172957302702e-05	3.594431771585207e-06	0.5149
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	pi_over_dxy	ModelB_weak_stems_1.2Ma	28	522	0.16612	0.1064	0.01612013822491318	0.008478580139436325	0.2952
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	pi_over_dxy	ModelB2_weak_stems_m1e-4	28	443	0.16612	0.07765	0.00034204626862771066	6.19996592364306e-05	0.4511
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	san_vs_yor_car	ModelA_ghost_pulse_120ka	1	277					
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	san_vs_yor_car	ModelB_weak_stems_1.2Ma	1	226					
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	san_vs_yor_car	ModelB2_weak_stems_m1e-4	1	240					
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_car	ModelA_ghost_pulse_120ka	8	277	0.03305	0.03362	0.592388818784111	0.918552976172493	-0.0217
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_car	ModelB_weak_stems_1.2Ma	8	226	0.03305	0.06138	0.0018961774074797684	0.0042120752560955675	-0.5962
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_car	ModelB2_weak_stems_m1e-4	8	240	0.03305	0.03909	0.26540067166319875	0.4184452897561285	-0.1687
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	yor_vs_yor_car	ModelA_ghost_pulse_120ka	4	535	0.02121	0.01596	0.8915208714211437	0.9781392598248173	-0.0084
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	yor_vs_yor_car	ModelB_weak_stems_1.2Ma	4	370	0.02121	0.02065	0.6991451005285176	0.5976082755738596	-0.1541
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	yor_vs_yor_car	ModelB2_weak_stems_m1e-4	4	344	0.02121	0.02115	0.6188013154722634	0.6763504286163475	-0.1221
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	2	208	0.97055	1.13554	0.2736842105263156	0.472088253681751	-0.2981
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	2	179	0.97055	1.91369	0.03683241252302026	0.0649478207489257	-0.7542
+Mode 1 (true phased all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	2	200	0.97055	1.27604	0.23112161962464922	0.3847377046536239	-0.36
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	pi_within	ModelA_ghost_pulse_120ka	28	160	0.02497	0.02925	0.021857095352230207	0.020599798768245015	-0.2748
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	pi_within	ModelB_weak_stems_1.2Ma	28	223	0.02497	0.04438	4.5744530493786324e-06	1.0795660735680664e-05	-0.5106
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	pi_within	ModelB2_weak_stems_m1e-4	28	194	0.02497	0.02868	0.04647765795270323	0.04315210928656677	-0.2367
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	dxy	ModelA_ghost_pulse_120ka	28	160	0.12213	0.28967	3.0927913906191063e-32	3.6593538030003365e-17	-0.9991
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	dxy	ModelB_weak_stems_1.2Ma	28	223	0.12213	0.30926	1.8777179345396106e-37	6.678049334951869e-18	-1.0
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	dxy	ModelB2_weak_stems_m1e-4	28	194	0.12213	0.30702	7.233350278497195e-36	1.2644952967123263e-17	-1.0
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	pi_over_dxy	ModelA_ghost_pulse_120ka	28	160	0.16612	0.10351	0.00514121401104553	0.009336851139144429	0.3085
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	pi_over_dxy	ModelB_weak_stems_1.2Ma	28	223	0.16612	0.14052	0.42921983133304714	0.29974688468347466	0.1204
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	pi_over_dxy	ModelB2_weak_stems_m1e-4	28	194	0.16612	0.09043	0.00280200432401864	0.001275606131807727	0.377
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	san_vs_yor_car	ModelA_ghost_pulse_120ka	1	13					
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	san_vs_yor_car	ModelB_weak_stems_1.2Ma	1	29					
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	san_vs_yor_car	ModelB2_weak_stems_m1e-4	1	18					
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_car	ModelA_ghost_pulse_120ka	8	13	0.03305	0.05337	0.05318197454420365	0.08904614477369896	-0.4615
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_car	ModelB_weak_stems_1.2Ma	8	29	0.03305	0.07169	0.003428821265633411	0.0013062570937333745	-0.7155
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_car	ModelB2_weak_stems_m1e-4	8	18	0.03305	0.05554	0.10430942055656017	0.03518330639612104	-0.5278
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	yor_vs_yor_car	ModelA_ghost_pulse_120ka	4	37	0.02121	0.03676	0.23413646687074158	0.14572923866890491	-0.4595
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	yor_vs_yor_car	ModelB_weak_stems_1.2Ma	4	48	0.02121	0.02872	0.4560347215809403	0.3591024101948471	-0.2917
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	yor_vs_yor_car	ModelB2_weak_stems_m1e-4	4	49	0.02121	0.02641	0.37205839665329105	0.317575343635277	-0.3163
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	2	9	0.97055	1.16667	0.36363636363636365	0.5818181818181818	-0.3333
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	2	16	0.97055	1.62221	0.19607843137254904	0.32679738562091504	-0.5
+Mode H (phased, homozygous carriers only, all SNPs) vs homozygous-carrier empirical all SNPs	hg_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	2	7	0.97055	1.3913	0.16666666666666666	0.2222222222222222	-0.7143
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	pi_within	ModelA_ghost_pulse_120ka	28	160	0.03594	0.04241	0.5500919366742562	0.7150617240412491	-0.0431
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	pi_within	ModelB_weak_stems_1.2Ma	28	223	0.03594	0.07576	0.04019565520544915	0.06545428942477828	-0.2132
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	pi_within	ModelB2_weak_stems_m1e-4	28	194	0.03594	0.03817	0.6153068740630394	0.5012427628783451	0.0775
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	dxy	ModelA_ghost_pulse_120ka	28	160	0.96445	0.97203	0.9863200090161495	0.9774634037585119	-0.0036
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	dxy	ModelB_weak_stems_1.2Ma	28	223	0.96445	0.95312	0.3357634535043642	0.19649331466254882	0.1499
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	dxy	ModelB2_weak_stems_m1e-4	28	194	0.96445	0.97902	0.428474955775671	0.27860465798607925	-0.1267
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	pi_over_dxy	ModelA_ghost_pulse_120ka	28	160	0.0374	0.04338	0.5500919366742562	0.7335957431391736	-0.0402
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	pi_over_dxy	ModelB_weak_stems_1.2Ma	28	223	0.0374	0.08169	0.045645742632725306	0.06385189597809644	-0.2144
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	pi_over_dxy	ModelB2_weak_stems_m1e-4	28	194	0.0374	0.03901	0.630317151691091	0.5032848452633201	0.0771
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	hg_vs_yor_car	ModelA_ghost_pulse_120ka	8	13	0.03745	0.06818	0.2163546120202467	0.24641244509361415	-0.3173
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	hg_vs_yor_car	ModelB_weak_stems_1.2Ma	8	29	0.03745	0.12313	0.05304441926832818	0.10023215535792121	-0.3879
+Mode H-def (phased, homozygous carriers only, defining SNPs) vs homozygous empirical defining	hg_vs_yor_car	ModelB2_weak_stems_m1e-4	8	18	0.03745	0.06386	0.5770341329151397	0.7170423581979486	-0.0972
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	pi_within	ModelA_ghost_pulse_120ka	50	781	0.02841	0.03659	0.028542848830607762	0.3255530964354413	-0.0823
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	pi_within	ModelB_weak_stems_1.2Ma	50	522	0.02841	0.05603	1.962872567237098e-05	0.0008074467792765633	-0.2861
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	pi_within	ModelB2_weak_stems_m1e-4	50	443	0.02841	0.03314	0.10479671087187448	0.31918050250587926	-0.0856
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	dxy	ModelA_ghost_pulse_120ka	50	781	0.9584	0.98034	0.0008440700041429932	0.0016746743363359883	-0.2648
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	dxy	ModelB_weak_stems_1.2Ma	50	522	0.9584	0.96809	0.07375367067915987	0.24947559007882414	-0.0985
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	dxy	ModelB2_weak_stems_m1e-4	50	443	0.9584	0.98118	0.0006545820957316226	0.0038100051769290916	-0.2495
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	pi_over_dxy	ModelA_ghost_pulse_120ka	50	781	0.03067	0.03729	0.0753618471351104	0.3995619373159993	-0.0706
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	pi_over_dxy	ModelB_weak_stems_1.2Ma	50	522	0.03067	0.05782	0.00012460675668571783	0.0011846597235999148	-0.2769
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	pi_over_dxy	ModelB2_weak_stems_m1e-4	50	443	0.03067	0.03396	0.1837514590906259	0.39770756784213035	-0.0726
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	san_vs_yor_car	ModelA_ghost_pulse_120ka	29	277	0.01963	0.05114	0.10601139034382104	0.11606984021666823	-0.1757
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	san_vs_yor_car	ModelB_weak_stems_1.2Ma	29	226	0.01963	0.11952	2.956996020803481e-06	1.8284520624810795e-06	-0.5442
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	san_vs_yor_car	ModelB2_weak_stems_m1e-4	29	240	0.01963	0.04447	0.08561746599416446	0.0725223596216963	-0.2032
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	yor_vs_yor_car	ModelA_ghost_pulse_120ka	45	535	0.0	0.00715	0.0030382478097913295	0.046638634435121826	-0.1677
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	yor_vs_yor_car	ModelB_weak_stems_1.2Ma	45	370	0.0	0.01732	0.0004053507932770996	0.009221653331220492	-0.2267
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	yor_vs_yor_car	ModelB2_weak_stems_m1e-4	45	344	0.0	0.01147	0.006133691272360944	0.02385939160124901	-0.1968
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	san_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	12	136	1.02491	0.90205	0.14787680600221115	0.1606313479188597	0.2451
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	san_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	12	107	1.02491	1.42724	0.3607291459026909	0.6558367068912382	-0.0794
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	san_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	12	127	1.02491	0.87013	0.3719654899660946	0.15673741215796122	0.248
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	hg_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	21	136	1.12351	0.90205	0.05631987655673093	0.11073826854721905	0.2167
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	hg_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	21	107	1.12351	1.42724	0.5449862639318388	0.39035640431576324	-0.1193
+Original Track C benchmark (phased defining SNPs) vs empirical unphased defining	hg_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	21	127	1.12351	0.87013	0.008472339386898205	0.12201078677188232	0.2111
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	pi_within	ModelA_ghost_pulse_120ka	50	781	0.00456	0.03659	2.9129544075172523e-16	3.5780806703924497e-07	-0.4264
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	pi_within	ModelB_weak_stems_1.2Ma	50	522	0.00456	0.05603	2.805268546422324e-22	6.32542328556844e-13	-0.6145
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	pi_within	ModelB2_weak_stems_m1e-4	50	443	0.00456	0.03314	4.669470009776087e-16	2.2851366689540387e-08	-0.4801
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	dxy	ModelA_ghost_pulse_120ka	50	781	0.10802	0.98034	2.866575931487748e-81	1.7189590882859612e-32	-1.0
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	dxy	ModelB_weak_stems_1.2Ma	50	522	0.10802	0.96809	7.454977867455094e-73	1.4291356507168773e-31	-1.0
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	dxy	ModelB2_weak_stems_m1e-4	50	443	0.10802	0.98118	1.815244650133329e-69	4.1575724549167405e-31	-1.0
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	pi_over_dxy	ModelA_ghost_pulse_120ka	50	781	0.04021	0.03729	0.004262123567472564	0.025685916043666712	0.1869
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	pi_over_dxy	ModelB_weak_stems_1.2Ma	50	522	0.04021	0.05782	0.1579520023608479	0.7902501917409325	-0.0228
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	pi_over_dxy	ModelB2_weak_stems_m1e-4	50	443	0.04021	0.03396	0.018592757861747515	0.028506021196063366	0.1882
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	san_vs_yor_car	ModelA_ghost_pulse_120ka	29	277	0.00597	0.05114	4.3937477182700535e-10	0.0002969924932633561	-0.4052
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	san_vs_yor_car	ModelB_weak_stems_1.2Ma	29	226	0.00597	0.11952	3.9421261752533077e-19	6.872904646446807e-12	-0.7827
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	san_vs_yor_car	ModelB2_weak_stems_m1e-4	29	240	0.00597	0.04447	1.5207623801790258e-09	3.1142407498061005e-05	-0.4718
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	yor_vs_yor_car	ModelA_ghost_pulse_120ka	45	535	0.00113	0.00715	1.6341607552664855e-06	0.11376586921649423	-0.1344
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	yor_vs_yor_car	ModelB_weak_stems_1.2Ma	45	370	0.00113	0.01732	1.30522495646298e-07	0.015289193127793267	-0.2131
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	yor_vs_yor_car	ModelB2_weak_stems_m1e-4	45	344	0.00113	0.01147	4.23438939907562e-07	0.0361026485072003	-0.1844
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	san_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	21	136	1.08321	0.90205	0.0403245909646026	0.015837068217344954	0.3277
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	san_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	21	107	1.08321	1.42724	0.6347628116929398	0.953822038544168	0.0085
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	san_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	21	127	1.08321	0.87013	0.008215853857342133	0.014568656190919948	0.3333
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	hg_vs_yor_over_yor_vs_yor	ModelA_ghost_pulse_120ka	32	136	1.43284	0.90205	0.014039416916691264	0.0037803777301975722	0.3295
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	hg_vs_yor_over_yor_vs_yor	ModelB_weak_stems_1.2Ma	32	107	1.43284	1.42724	0.5479665788166188	0.862953818512307	0.0204
+Original Track C benchmark (phased defining SNPs) vs empirical unphased all SNPs [the apples-to-oranges check]	hg_vs_yor_over_yor_vs_yor	ModelB2_weak_stems_m1e-4	32	127	1.43284	0.87013	0.004925638697174786	0.007526913921160293	0.3061

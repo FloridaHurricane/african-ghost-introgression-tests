@@ -1,0 +1,1565 @@
+{
+ "note": "Round 3. Empirical inner-core edge trim NOT computed: site-level HGDP genotypes were deleted as scratch after the apples-to-apples round and the 0 GB download rule forbids re-fetching.",
+ "recombination_note": "Same pipeline as track_c_apples_to_apples: recombination rate drawn per replicate from empirical span rates (part2_uncensored_54 span_cM_per_Mb), not fixed r=1e-8; mu=1.25e-8; 400 kb; 800 reps (400 for D_550 and D_700); 8 workers.",
+ "empirical_homozygous": {
+  "n": 28,
+  "n_both_hg_yor": 8,
+  "pi_within": [
+   28,
+   0.024966909252749837
+  ],
+  "dxy": [
+   28,
+   0.12213235490543242
+  ],
+  "pi_over_dxy_median_of_per_locus": [
+   28,
+   0.16611616952241332
+  ],
+  "hg_vs_yor": [
+   8,
+   0.033052441323786264
+  ],
+  "snp_density_per_bp": [
+   28,
+   0.025269117647058824
+  ],
+  "pi_within_bp": [
+   28,
+   0.0005879183490968792
+  ],
+  "dxy_bp": [
+   28,
+   0.0030991841838121786
+  ],
+  "hg_vs_yor_bp": [
+   8,
+   0.0009714129408948239
+  ],
+  "pi_over_dxy_ratio_of_medians": 0.20442502129826134
+ },
+ "models": {
+  "ModelA_ghost_pulse_120ka": {
+   "n_blocks": 805,
+   "n_blocks_with_ge2_hom_carriers": 164,
+   "modeH_hom_all": {
+    "n_blocks": 164,
+    "pi_within": {
+     "n": 164,
+     "median": 0.0297738109669859
+    },
+    "dxy": {
+     "n": 164,
+     "median": 0.2948813511641284
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 164,
+     "median": 0.10806824744856713
+    },
+    "pi_over_dxy_ratio_of_medians": 0.10096878235753218,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 16,
+     "median": 0.05005542813455657
+    }
+   },
+   "mode1_phased_all": {
+    "n_blocks": 805,
+    "pi_within": {
+     "n": 805,
+     "median": 0.019337872226709827
+    },
+    "dxy": {
+     "n": 805,
+     "median": 0.27391554586211075
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 805,
+     "median": 0.07007124592154781
+    },
+    "pi_over_dxy_ratio_of_medians": 0.07059793618447828,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 256,
+     "median": 0.03408993602211702
+    }
+   },
+   "mode3_unph_all": {
+    "n_blocks": 805,
+    "pi_within": {
+     "n": 547,
+     "median": 0.006552995622173324
+    },
+    "dxy": {
+     "n": 547,
+     "median": 0.23314635367118522
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 547,
+     "median": 0.028313815331048067
+    },
+    "pi_over_dxy_ratio_of_medians": 0.028106790086947928,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 148,
+     "median": 0.009630062436332378
+    }
+   },
+   "mode1_phased_all_inner60": {
+    "n_blocks": 805,
+    "pi_within": {
+     "n": 805,
+     "median": 0.009764229578471064
+    },
+    "dxy": {
+     "n": 805,
+     "median": 0.27708360506064955
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 805,
+     "median": 0.03406302622083233
+    },
+    "pi_over_dxy_ratio_of_medians": 0.03523929023636681,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 256,
+     "median": 0.01997255335709311
+    }
+   },
+   "mode1_phased_all_inner40": {
+    "n_blocks": 805,
+    "pi_within": {
+     "n": 805,
+     "median": 0.008118129758430787
+    },
+    "dxy": {
+     "n": 805,
+     "median": 0.27826455624646695
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 805,
+     "median": 0.028942959668821634
+    },
+    "pi_over_dxy_ratio_of_medians": 0.02917414229083608,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 256,
+     "median": 0.01740722039888917
+    }
+   },
+   "per_bp": {
+    "mode1_pi_within_bp": {
+     "n": 805,
+     "median": 0.00015550867262983332
+    },
+    "mode1_dxy_bp": {
+     "n": 805,
+     "median": 0.002182639343821586
+    },
+    "snp_density_per_bp": {
+     "n": 805,
+     "median": 0.008041672667914926
+    },
+    "modeH_hom_pi_within_bp": {
+     "n": 164,
+     "median": 0.00024471112748641096
+    },
+    "modeH_hom_dxy_bp": {
+     "n": 164,
+     "median": 0.0022324298566272155
+    }
+   },
+   "cM": {
+    "n": 805,
+    "median": 0.025491339999999998,
+    "vs_REAL_DEEP_35": {
+     "n_emp": 35,
+     "n_sim": 805,
+     "median_emp": 0.02068,
+     "median_sim": 0.025491339999999998,
+     "ks_p": 0.08121690187360672,
+     "mannwhitney_p": 0.14265388476189528
+    },
+    "vs_uncensored_54": {
+     "n_emp": 54,
+     "n_sim": 805,
+     "median_emp": 0.021525,
+     "median_sim": 0.025491339999999998,
+     "ks_p": 0.13492293819296544,
+     "mannwhitney_p": 0.32491911698768294
+    }
+   },
+   "tests_vs_empirical_homozygous": {
+    "pi_within": {
+     "n_emp": 28,
+     "n_sim": 164,
+     "median_emp": 0.024966909252749837,
+     "median_sim": 0.0297738109669859,
+     "ks_p": 0.013753424315713044,
+     "mannwhitney_p": 0.015546302728378765
+    },
+    "dxy": {
+     "n_emp": 28,
+     "n_sim": 164,
+     "median_emp": 0.12213235490543242,
+     "median_sim": 0.2948813511641284,
+     "ks_p": 1.6374685583517233e-32,
+     "mannwhitney_p": 3.39790486766612e-17
+    },
+    "pi_over_dxy": {
+     "n_emp": 28,
+     "n_sim": 164,
+     "median_emp": 0.16611616952241332,
+     "median_sim": 0.10806824744856713,
+     "ks_p": 0.08329386310329219,
+     "mannwhitney_p": 0.017363515947005418
+    },
+    "sy": {
+     "n_emp": 8,
+     "n_sim": 16,
+     "median_emp": 0.033052441323786264,
+     "median_sim": 0.05005542813455657,
+     "ks_p": 0.1255657938926212,
+     "mannwhitney_p": 0.23814127273543073
+    }
+   },
+   "per_bp_tests_modeH_vs_empirical": {
+    "pi_within_bp": {
+     "n_emp": 28,
+     "n_sim": 164,
+     "median_emp": 0.0005879183490968792,
+     "median_sim": 0.00024471112748641096,
+     "ks_p": 4.307509844744594e-06,
+     "mannwhitney_p": 1.857902179103076e-05
+    },
+    "dxy_bp": {
+     "n_emp": 28,
+     "n_sim": 164,
+     "median_emp": 0.0030991841838121786,
+     "median_sim": 0.0022324298566272155,
+     "ks_p": 9.622059644036994e-08,
+     "mannwhitney_p": 2.5915826666541623e-09
+    }
+   }
+  },
+  "ModelB_weak_stems_1.2Ma": {
+   "n_blocks": 552,
+   "n_blocks_with_ge2_hom_carriers": 251,
+   "modeH_hom_all": {
+    "n_blocks": 251,
+    "pi_within": {
+     "n": 251,
+     "median": 0.03905325443786982
+    },
+    "dxy": {
+     "n": 251,
+     "median": 0.3051000597371565
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 251,
+     "median": 0.12301075268817206
+    },
+    "pi_over_dxy_ratio_of_medians": 0.12800146440978796,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 24,
+     "median": 0.08146246629429893
+    }
+   },
+   "mode1_phased_all": {
+    "n_blocks": 552,
+    "pi_within": {
+     "n": 552,
+     "median": 0.029844824285244063
+    },
+    "dxy": {
+     "n": 552,
+     "median": 0.29952474777057725
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 552,
+     "median": 0.09749232396912651
+    },
+    "pi_over_dxy_ratio_of_medians": 0.09964059566825471,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 225,
+     "median": 0.06626880517219942
+    }
+   },
+   "mode3_unph_all": {
+    "n_blocks": 552,
+    "pi_within": {
+     "n": 354,
+     "median": 0.01115801604770458
+    },
+    "dxy": {
+     "n": 354,
+     "median": 0.27727646165799824
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 354,
+     "median": 0.03884185322366268
+    },
+    "pi_over_dxy_ratio_of_medians": 0.040241483106731354,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 140,
+     "median": 0.02678909391464155
+    }
+   },
+   "mode1_phased_all_inner60": {
+    "n_blocks": 552,
+    "pi_within": {
+     "n": 552,
+     "median": 0.020459471647609903
+    },
+    "dxy": {
+     "n": 552,
+     "median": 0.3051036814413747
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 552,
+     "median": 0.06693533532204314
+    },
+    "pi_over_dxy_ratio_of_medians": 0.06705743946108748,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 225,
+     "median": 0.04615384615384615
+    }
+   },
+   "mode1_phased_all_inner40": {
+    "n_blocks": 552,
+    "pi_within": {
+     "n": 552,
+     "median": 0.01822592715104388
+    },
+    "dxy": {
+     "n": 552,
+     "median": 0.309812411692493
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 552,
+     "median": 0.059352357677699655
+    },
+    "pi_over_dxy_ratio_of_medians": 0.05882891215195789,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 225,
+     "median": 0.04520697167755991
+    }
+   },
+   "per_bp": {
+    "mode1_pi_within_bp": {
+     "n": 552,
+     "median": 0.00022464388165265465
+    },
+    "mode1_dxy_bp": {
+     "n": 552,
+     "median": 0.0022302271690658798
+    },
+    "snp_density_per_bp": {
+     "n": 552,
+     "median": 0.007657367719932147
+    },
+    "modeH_hom_pi_within_bp": {
+     "n": 251,
+     "median": 0.0002947244326554671
+    },
+    "modeH_hom_dxy_bp": {
+     "n": 251,
+     "median": 0.0023269170861161363
+    }
+   },
+   "cM": {
+    "n": 552,
+    "median": 0.016308813999999998,
+    "vs_REAL_DEEP_35": {
+     "n_emp": 35,
+     "n_sim": 552,
+     "median_emp": 0.02068,
+     "median_sim": 0.016308813999999998,
+     "ks_p": 0.05989086273714682,
+     "mannwhitney_p": 0.33321872696499877
+    },
+    "vs_uncensored_54": {
+     "n_emp": 54,
+     "n_sim": 552,
+     "median_emp": 0.021525,
+     "median_sim": 0.016308813999999998,
+     "ks_p": 0.0029682668764932814,
+     "mannwhitney_p": 0.05944408479705323
+    }
+   },
+   "tests_vs_empirical_homozygous": {
+    "pi_within": {
+     "n_emp": 28,
+     "n_sim": 251,
+     "median_emp": 0.024966909252749837,
+     "median_sim": 0.03905325443786982,
+     "ks_p": 0.0002074664947721105,
+     "mannwhitney_p": 0.0003643905604759921
+    },
+    "dxy": {
+     "n_emp": 28,
+     "n_sim": 251,
+     "median_emp": 0.12213235490543242,
+     "median_sim": 0.3051000597371565,
+     "ks_p": 8.260320899221912e-39,
+     "mannwhitney_p": 4.0877176658954124e-18
+    },
+    "pi_over_dxy": {
+     "n_emp": 28,
+     "n_sim": 251,
+     "median_emp": 0.16611616952241332,
+     "median_sim": 0.12301075268817206,
+     "ks_p": 0.20488512001567458,
+     "mannwhitney_p": 0.06895243329234484
+    },
+    "sy": {
+     "n_emp": 8,
+     "n_sim": 24,
+     "median_emp": 0.033052441323786264,
+     "median_sim": 0.08146246629429893,
+     "ks_p": 0.00012454484089634255,
+     "mannwhitney_p": 8.556515786771626e-06
+    }
+   },
+   "per_bp_tests_modeH_vs_empirical": {
+    "pi_within_bp": {
+     "n_emp": 28,
+     "n_sim": 251,
+     "median_emp": 0.0005879183490968792,
+     "median_sim": 0.0002947244326554671,
+     "ks_p": 0.00029996592542494134,
+     "mannwhitney_p": 0.0003043915783179455
+    },
+    "dxy_bp": {
+     "n_emp": 28,
+     "n_sim": 251,
+     "median_emp": 0.0030991841838121786,
+     "median_sim": 0.0023269170861161363,
+     "ks_p": 4.792392928651837e-08,
+     "mannwhitney_p": 8.41476501911692e-09
+    }
+   }
+  },
+  "ModelB2_weak_stems_m1e-4": {
+   "n_blocks": 434,
+   "n_blocks_with_ge2_hom_carriers": 155,
+   "modeH_hom_all": {
+    "n_blocks": 155,
+    "pi_within": {
+     "n": 155,
+     "median": 0.03459915611814345
+    },
+    "dxy": {
+     "n": 155,
+     "median": 0.3018966547192354
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 155,
+     "median": 0.11215481763061169
+    },
+    "pi_over_dxy_ratio_of_medians": 0.11460596060701882,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 30,
+     "median": 0.04474327953415406
+    }
+   },
+   "mode1_phased_all": {
+    "n_blocks": 434,
+    "pi_within": {
+     "n": 434,
+     "median": 0.026386092245634173
+    },
+    "dxy": {
+     "n": 434,
+     "median": 0.3005101007612813
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 434,
+     "median": 0.08282225744523233
+    },
+    "pi_over_dxy_ratio_of_medians": 0.08780434394314988,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 220,
+     "median": 0.042077957121130355
+    }
+   },
+   "mode3_unph_all": {
+    "n_blocks": 434,
+    "pi_within": {
+     "n": 265,
+     "median": 0.010533001524799595
+    },
+    "dxy": {
+     "n": 265,
+     "median": 0.2798706258423899
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 265,
+     "median": 0.038854952453857734
+    },
+    "pi_over_dxy_ratio_of_medians": 0.03763525197793101,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 136,
+     "median": 0.01552930465889386
+    }
+   },
+   "mode1_phased_all_inner60": {
+    "n_blocks": 434,
+    "pi_within": {
+     "n": 434,
+     "median": 0.020387698491543964
+    },
+    "dxy": {
+     "n": 434,
+     "median": 0.3089590746191746
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 434,
+     "median": 0.06082017062812012
+    },
+    "pi_over_dxy_ratio_of_medians": 0.06598834656879395,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 220,
+     "median": 0.03167216335063437
+    }
+   },
+   "mode1_phased_all_inner40": {
+    "n_blocks": 434,
+    "pi_within": {
+     "n": 434,
+     "median": 0.016757444662184602
+    },
+    "dxy": {
+     "n": 434,
+     "median": 0.31463596985420794
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 434,
+     "median": 0.05388106324293006
+    },
+    "pi_over_dxy_ratio_of_medians": 0.053259786762300115,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 220,
+     "median": 0.027303265210241956
+    }
+   },
+   "per_bp": {
+    "mode1_pi_within_bp": {
+     "n": 434,
+     "median": 0.0002104920895174302
+    },
+    "mode1_dxy_bp": {
+     "n": 434,
+     "median": 0.002322539182291113
+    },
+    "snp_density_per_bp": {
+     "n": 434,
+     "median": 0.007833418586753852
+    },
+    "modeH_hom_pi_within_bp": {
+     "n": 155,
+     "median": 0.00026390197926484443
+    },
+    "modeH_hom_dxy_bp": {
+     "n": 155,
+     "median": 0.0023486071286151046
+    }
+   },
+   "cM": {
+    "n": 434,
+    "median": 0.013829203499999998,
+    "vs_REAL_DEEP_35": {
+     "n_emp": 35,
+     "n_sim": 434,
+     "median_emp": 0.02068,
+     "median_sim": 0.013829203499999998,
+     "ks_p": 0.007979719156223523,
+     "mannwhitney_p": 0.0354199721935845
+    },
+    "vs_uncensored_54": {
+     "n_emp": 54,
+     "n_sim": 434,
+     "median_emp": 0.021525,
+     "median_sim": 0.013829203499999998,
+     "ks_p": 9.67290013571048e-05,
+     "mannwhitney_p": 0.0014683572931784934
+    }
+   },
+   "tests_vs_empirical_homozygous": {
+    "pi_within": {
+     "n_emp": 28,
+     "n_sim": 155,
+     "median_emp": 0.024966909252749837,
+     "median_sim": 0.03459915611814345,
+     "ks_p": 0.00038792871377323816,
+     "mannwhitney_p": 0.0002586126863165306
+    },
+    "dxy": {
+     "n_emp": 28,
+     "n_sim": 155,
+     "median_emp": 0.12213235490543242,
+     "median_sim": 0.3018966547192354,
+     "ks_p": 2.411327152937263e-33,
+     "mannwhitney_p": 4.099765098583262e-17
+    },
+    "pi_over_dxy": {
+     "n_emp": 28,
+     "n_sim": 155,
+     "median_emp": 0.16611616952241332,
+     "median_sim": 0.11215481763061169,
+     "ks_p": 0.021565693646927953,
+     "mannwhitney_p": 0.02467734022249927
+    },
+    "sy": {
+     "n_emp": 8,
+     "n_sim": 30,
+     "median_emp": 0.033052441323786264,
+     "median_sim": 0.04474327953415406,
+     "ks_p": 0.08124033351237984,
+     "mannwhitney_p": 0.04537978596702255
+    }
+   },
+   "per_bp_tests_modeH_vs_empirical": {
+    "pi_within_bp": {
+     "n_emp": 28,
+     "n_sim": 155,
+     "median_emp": 0.0005879183490968792,
+     "median_sim": 0.00026390197926484443,
+     "ks_p": 3.2561319878590936e-06,
+     "mannwhitney_p": 0.00018772827666458996
+    },
+    "dxy_bp": {
+     "n_emp": 28,
+     "n_sim": 155,
+     "median_emp": 0.0030991841838121786,
+     "median_sim": 0.0023486071286151046,
+     "ks_p": 3.898063261960313e-05,
+     "mannwhitney_p": 2.648542356221299e-06
+    }
+   }
+  },
+  "ModelD_550ka_split_120ka_pulse": {
+   "n_blocks": 165,
+   "n_blocks_with_ge2_hom_carriers": 53,
+   "modeH_hom_all": {
+    "n_blocks": 53,
+    "pi_within": {
+     "n": 53,
+     "median": 0.04454022988505748
+    },
+    "dxy": {
+     "n": 53,
+     "median": 0.31214764702391556
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 53,
+     "median": 0.1327651763471876
+    },
+    "pi_over_dxy_ratio_of_medians": 0.14268962239412614,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 8,
+     "median": 0.05110401969686387
+    }
+   },
+   "mode1_phased_all": {
+    "n_blocks": 165,
+    "pi_within": {
+     "n": 165,
+     "median": 0.029813664596273288
+    },
+    "dxy": {
+     "n": 165,
+     "median": 0.2962154973816026
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 165,
+     "median": 0.10394082454623559
+    },
+    "pi_over_dxy_ratio_of_medians": 0.10064856450729698,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 99,
+     "median": 0.04193548387096774
+    }
+   },
+   "mode3_unph_all": {
+    "n_blocks": 165,
+    "pi_within": {
+     "n": 122,
+     "median": 0.00926674160397735
+    },
+    "dxy": {
+     "n": 122,
+     "median": 0.2606996094770335
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 122,
+     "median": 0.037269234788338226
+    },
+    "pi_over_dxy_ratio_of_medians": 0.03554566737774,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 77,
+     "median": 0.01302402677249799
+    }
+   },
+   "mode1_phased_all_inner60": {
+    "n_blocks": 165,
+    "pi_within": {
+     "n": 165,
+     "median": 0.020379230905546695
+    },
+    "dxy": {
+     "n": 165,
+     "median": 0.3112724438281172
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 165,
+     "median": 0.06661879954223478
+    },
+    "pi_over_dxy_ratio_of_medians": 0.06547071965290954,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 99,
+     "median": 0.031609195402298854
+    }
+   },
+   "mode1_phased_all_inner40": {
+    "n_blocks": 165,
+    "pi_within": {
+     "n": 165,
+     "median": 0.018356643356643356
+    },
+    "dxy": {
+     "n": 165,
+     "median": 0.31058166685496924
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 165,
+     "median": 0.05708026531978336
+    },
+    "pi_over_dxy_ratio_of_medians": 0.059104078944927765,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 99,
+     "median": 0.02962962962962963
+    }
+   },
+   "per_bp": {
+    "mode1_pi_within_bp": {
+     "n": 165,
+     "median": 0.00023562329725351595
+    },
+    "mode1_dxy_bp": {
+     "n": 165,
+     "median": 0.0022226870101422634
+    },
+    "snp_density_per_bp": {
+     "n": 165,
+     "median": 0.007597294382903637
+    },
+    "modeH_hom_pi_within_bp": {
+     "n": 53,
+     "median": 0.0003230055193176116
+    },
+    "modeH_hom_dxy_bp": {
+     "n": 53,
+     "median": 0.002489803052580478
+    }
+   },
+   "cM": {
+    "n": 165,
+    "median": 0.01297422,
+    "vs_REAL_DEEP_35": {
+     "n_emp": 35,
+     "n_sim": 165,
+     "median_emp": 0.02068,
+     "median_sim": 0.01297422,
+     "ks_p": 0.00034040359914355614,
+     "mannwhitney_p": 0.01547389322842481
+    },
+    "vs_uncensored_54": {
+     "n_emp": 54,
+     "n_sim": 165,
+     "median_emp": 0.021525,
+     "median_sim": 0.01297422,
+     "ks_p": 2.559991976813322e-06,
+     "mannwhitney_p": 0.0005808127906403167
+    }
+   },
+   "tests_vs_empirical_homozygous": {
+    "pi_within": {
+     "n_emp": 28,
+     "n_sim": 53,
+     "median_emp": 0.024966909252749837,
+     "median_sim": 0.04454022988505748,
+     "ks_p": 0.0002335807603575973,
+     "mannwhitney_p": 0.0004310153344220261
+    },
+    "dxy": {
+     "n_emp": 28,
+     "n_sim": 53,
+     "median_emp": 0.12213235490543242,
+     "median_sim": 0.31214764702391556,
+     "ks_p": 4.496580144094636e-22,
+     "mannwhitney_p": 1.792953105182345e-13
+    },
+    "pi_over_dxy": {
+     "n_emp": 28,
+     "n_sim": 53,
+     "median_emp": 0.16611616952241332,
+     "median_sim": 0.1327651763471876,
+     "ks_p": 0.10328011135793795,
+     "mannwhitney_p": 0.11780864129735062
+    },
+    "sy": {
+     "n_emp": 8,
+     "n_sim": 8,
+     "median_emp": 0.033052441323786264,
+     "median_sim": 0.05110401969686387,
+     "ks_p": 0.002486402486402486,
+     "mannwhitney_p": 0.006993006993006993
+    }
+   },
+   "per_bp_tests_modeH_vs_empirical": {
+    "pi_within_bp": {
+     "n_emp": 28,
+     "n_sim": 53,
+     "median_emp": 0.0005879183490968792,
+     "median_sim": 0.0003230055193176116,
+     "ks_p": 0.0005473071942059585,
+     "mannwhitney_p": 0.0037950699847421696
+    },
+    "dxy_bp": {
+     "n_emp": 28,
+     "n_sim": 53,
+     "median_emp": 0.0030991841838121786,
+     "median_sim": 0.002489803052580478,
+     "ks_p": 0.008096688938765882,
+     "mannwhitney_p": 0.00021638748024022962
+    }
+   }
+  },
+  "ModelD_600ka_split_120ka_pulse": {
+   "n_blocks": 381,
+   "n_blocks_with_ge2_hom_carriers": 141,
+   "modeH_hom_all": {
+    "n_blocks": 141,
+    "pi_within": {
+     "n": 141,
+     "median": 0.035676185786968656
+    },
+    "dxy": {
+     "n": 141,
+     "median": 0.2978973809180189
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 141,
+     "median": 0.11969342863128454
+    },
+    "pi_over_dxy_ratio_of_medians": 0.11975998472033131,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 21,
+     "median": 0.04659498207885305
+    }
+   },
+   "mode1_phased_all": {
+    "n_blocks": 381,
+    "pi_within": {
+     "n": 381,
+     "median": 0.025191782966541423
+    },
+    "dxy": {
+     "n": 381,
+     "median": 0.29059055924727567
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 381,
+     "median": 0.08406836324270231
+    },
+    "pi_over_dxy_ratio_of_medians": 0.08669167722377615,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 200,
+     "median": 0.0383592307715703
+    }
+   },
+   "mode3_unph_all": {
+    "n_blocks": 381,
+    "pi_within": {
+     "n": 261,
+     "median": 0.00950259762709572
+    },
+    "dxy": {
+     "n": 261,
+     "median": 0.257726413098523
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 261,
+     "median": 0.0370517257152371
+    },
+    "pi_over_dxy_ratio_of_medians": 0.03687087215024054,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 142,
+     "median": 0.013348555795372457
+    }
+   },
+   "mode1_phased_all_inner60": {
+    "n_blocks": 381,
+    "pi_within": {
+     "n": 381,
+     "median": 0.018101456186039686
+    },
+    "dxy": {
+     "n": 381,
+     "median": 0.2996730308869037
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 381,
+     "median": 0.06165038233454915
+    },
+    "pi_over_dxy_ratio_of_medians": 0.060404021451203445,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 200,
+     "median": 0.026671361452253677
+    }
+   },
+   "mode1_phased_all_inner40": {
+    "n_blocks": 381,
+    "pi_within": {
+     "n": 381,
+     "median": 0.015603715170278639
+    },
+    "dxy": {
+     "n": 381,
+     "median": 0.30506065681945077
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 381,
+     "median": 0.05271751279736723
+    },
+    "pi_over_dxy_ratio_of_medians": 0.051149549512422544,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 200,
+     "median": 0.023091520908858368
+    }
+   },
+   "per_bp": {
+    "mode1_pi_within_bp": {
+     "n": 381,
+     "median": 0.00019461968127128018
+    },
+    "mode1_dxy_bp": {
+     "n": 381,
+     "median": 0.0022183482451754092
+    },
+    "snp_density_per_bp": {
+     "n": 381,
+     "median": 0.007744455934735149
+    },
+    "modeH_hom_pi_within_bp": {
+     "n": 141,
+     "median": 0.0002875193773841457
+    },
+    "modeH_hom_dxy_bp": {
+     "n": 141,
+     "median": 0.002372225078059554
+    }
+   },
+   "cM": {
+    "n": 381,
+    "median": 0.014517332,
+    "vs_REAL_DEEP_35": {
+     "n_emp": 35,
+     "n_sim": 381,
+     "median_emp": 0.02068,
+     "median_sim": 0.014517332,
+     "ks_p": 0.0036774488132441307,
+     "mannwhitney_p": 0.04901289905826464
+    },
+    "vs_uncensored_54": {
+     "n_emp": 54,
+     "n_sim": 381,
+     "median_emp": 0.021525,
+     "median_sim": 0.014517332,
+     "ks_p": 4.104014122475513e-05,
+     "mannwhitney_p": 0.002601817977923185
+    }
+   },
+   "tests_vs_empirical_homozygous": {
+    "pi_within": {
+     "n_emp": 28,
+     "n_sim": 141,
+     "median_emp": 0.024966909252749837,
+     "median_sim": 0.035676185786968656,
+     "ks_p": 0.0008242196709319684,
+     "mannwhitney_p": 0.00017199757494284468
+    },
+    "dxy": {
+     "n_emp": 28,
+     "n_sim": 141,
+     "median_emp": 0.12213235490543242,
+     "median_sim": 0.2978973809180189,
+     "ks_p": 7.862575771692466e-31,
+     "mannwhitney_p": 7.394684449338726e-17
+    },
+    "pi_over_dxy": {
+     "n_emp": 28,
+     "n_sim": 141,
+     "median_emp": 0.16611616952241332,
+     "median_sim": 0.11969342863128454,
+     "ks_p": 0.07304025471876752,
+     "mannwhitney_p": 0.06017210594003319
+    },
+    "sy": {
+     "n_emp": 8,
+     "n_sim": 21,
+     "median_emp": 0.033052441323786264,
+     "median_sim": 0.04659498207885305,
+     "ks_p": 0.042909081589741264,
+     "mannwhitney_p": 0.052611922476989946
+    }
+   },
+   "per_bp_tests_modeH_vs_empirical": {
+    "pi_within_bp": {
+     "n_emp": 28,
+     "n_sim": 141,
+     "median_emp": 0.0005879183490968792,
+     "median_sim": 0.0002875193773841457,
+     "ks_p": 2.1533708768596655e-05,
+     "mannwhitney_p": 0.0003615491493143874
+    },
+    "dxy_bp": {
+     "n_emp": 28,
+     "n_sim": 141,
+     "median_emp": 0.0030991841838121786,
+     "median_sim": 0.002372225078059554,
+     "ks_p": 1.4506994684955663e-05,
+     "mannwhitney_p": 6.975488715546421e-07
+    }
+   }
+  },
+  "ModelD_700ka_split_120ka_pulse": {
+   "n_blocks": 211,
+   "n_blocks_with_ge2_hom_carriers": 83,
+   "modeH_hom_all": {
+    "n_blocks": 83,
+    "pi_within": {
+     "n": 83,
+     "median": 0.032352941176470584
+    },
+    "dxy": {
+     "n": 83,
+     "median": 0.2943056216158326
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 83,
+     "median": 0.10262130507529281
+    },
+    "pi_over_dxy_ratio_of_medians": 0.10992974241824713,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 13,
+     "median": 0.06020066889632107
+    }
+   },
+   "mode1_phased_all": {
+    "n_blocks": 211,
+    "pi_within": {
+     "n": 211,
+     "median": 0.023809523809523808
+    },
+    "dxy": {
+     "n": 211,
+     "median": 0.284359868935967
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 211,
+     "median": 0.07816165168553282
+    },
+    "pi_over_dxy_ratio_of_medians": 0.08373025314231422,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 107,
+     "median": 0.03676470588235294
+    }
+   },
+   "mode3_unph_all": {
+    "n_blocks": 211,
+    "pi_within": {
+     "n": 136,
+     "median": 0.009454892705857814
+    },
+    "dxy": {
+     "n": 136,
+     "median": 0.25763645032534677
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 136,
+     "median": 0.02995742489308858
+    },
+    "pi_over_dxy_ratio_of_medians": 0.03669858319317026,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 59,
+     "median": 0.016481246284073117
+    }
+   },
+   "mode1_phased_all_inner60": {
+    "n_blocks": 211,
+    "pi_within": {
+     "n": 211,
+     "median": 0.018229781872588394
+    },
+    "dxy": {
+     "n": 211,
+     "median": 0.2972851362767329
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 211,
+     "median": 0.057307144320678766
+    },
+    "pi_over_dxy_ratio_of_medians": 0.06132086555319366,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 107,
+     "median": 0.030534351145038167
+    }
+   },
+   "mode1_phased_all_inner40": {
+    "n_blocks": 211,
+    "pi_within": {
+     "n": 211,
+     "median": 0.016065310118173554
+    },
+    "dxy": {
+     "n": 211,
+     "median": 0.29987972508591065
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 211,
+     "median": 0.05306230243164405
+    },
+    "pi_over_dxy_ratio_of_medians": 0.05357251182476943,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 107,
+     "median": 0.02788461538461539
+    }
+   },
+   "per_bp": {
+    "mode1_pi_within_bp": {
+     "n": 211,
+     "median": 0.0001862531454725291
+    },
+    "mode1_dxy_bp": {
+     "n": 211,
+     "median": 0.0022510004246315165
+    },
+    "snp_density_per_bp": {
+     "n": 211,
+     "median": 0.007881281955356029
+    },
+    "modeH_hom_pi_within_bp": {
+     "n": 83,
+     "median": 0.0002541771498612993
+    },
+    "modeH_hom_dxy_bp": {
+     "n": 83,
+     "median": 0.0023517872597491134
+    }
+   },
+   "cM": {
+    "n": 211,
+    "median": 0.013671185000000002,
+    "vs_REAL_DEEP_35": {
+     "n_emp": 35,
+     "n_sim": 211,
+     "median_emp": 0.02068,
+     "median_sim": 0.013671185000000002,
+     "ks_p": 0.02630143954445968,
+     "mannwhitney_p": 0.05975171446129673
+    },
+    "vs_uncensored_54": {
+     "n_emp": 54,
+     "n_sim": 211,
+     "median_emp": 0.021525,
+     "median_sim": 0.013671185000000002,
+     "ks_p": 0.0010666633063436258,
+     "mannwhitney_p": 0.004449040592601891
+    }
+   },
+   "tests_vs_empirical_homozygous": {
+    "pi_within": {
+     "n_emp": 28,
+     "n_sim": 83,
+     "median_emp": 0.024966909252749837,
+     "median_sim": 0.032352941176470584,
+     "ks_p": 0.012095387713973454,
+     "mannwhitney_p": 0.005428108569778686
+    },
+    "dxy": {
+     "n_emp": 28,
+     "n_sim": 83,
+     "median_emp": 0.12213235490543242,
+     "median_sim": 0.2943056216158326,
+     "ks_p": 1.3646927377711276e-26,
+     "mannwhitney_p": 3.108493409050043e-15
+    },
+    "pi_over_dxy": {
+     "n_emp": 28,
+     "n_sim": 83,
+     "median_emp": 0.16611616952241332,
+     "median_sim": 0.10262130507529281,
+     "ks_p": 0.09399103882797276,
+     "mannwhitney_p": 0.03559930076692542
+    },
+    "sy": {
+     "n_emp": 8,
+     "n_sim": 13,
+     "median_emp": 0.033052441323786264,
+     "median_sim": 0.06020066889632107,
+     "ks_p": 0.1343604108309991,
+     "mannwhitney_p": 0.04455255786525137
+    }
+   },
+   "per_bp_tests_modeH_vs_empirical": {
+    "pi_within_bp": {
+     "n_emp": 28,
+     "n_sim": 83,
+     "median_emp": 0.0005879183490968792,
+     "median_sim": 0.0002541771498612993,
+     "ks_p": 0.00011444380723666609,
+     "mannwhitney_p": 0.0002769119717773174
+    },
+    "dxy_bp": {
+     "n_emp": 28,
+     "n_sim": 83,
+     "median_emp": 0.0030991841838121786,
+     "median_sim": 0.0023517872597491134,
+     "ks_p": 7.902666888850293e-06,
+     "mannwhitney_p": 1.6655177539002276e-06
+    }
+   }
+  },
+  "ModelE_Cousins2025_1.5Ma_split_300ka_merger20pct": {
+   "n_blocks": 912,
+   "n_blocks_with_ge2_hom_carriers": 292,
+   "modeH_hom_all": {
+    "n_blocks": 292,
+    "pi_within": {
+     "n": 292,
+     "median": 0.03539142273655548
+    },
+    "dxy": {
+     "n": 292,
+     "median": 0.2896060129545042
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 292,
+     "median": 0.1201919868374445
+    },
+    "pi_over_dxy_ratio_of_medians": 0.12220541409171401,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 38,
+     "median": 0.045476236465067654
+    }
+   },
+   "mode1_phased_all": {
+    "n_blocks": 912,
+    "pi_within": {
+     "n": 912,
+     "median": 0.027360716306275682
+    },
+    "dxy": {
+     "n": 912,
+     "median": 0.27778903718350084
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 912,
+     "median": 0.09661932765844289
+    },
+    "pi_over_dxy_ratio_of_medians": 0.09849458633675973,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 461,
+     "median": 0.03870192307692307
+    }
+   },
+   "mode3_unph_all": {
+    "n_blocks": 912,
+    "pi_within": {
+     "n": 561,
+     "median": 0.009364548531041274
+    },
+    "dxy": {
+     "n": 561,
+     "median": 0.2514008158551637
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 561,
+     "median": 0.037602367492469584
+    },
+    "pi_over_dxy_ratio_of_medians": 0.0372494755006537,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 244,
+     "median": 0.011084781463928384
+    }
+   },
+   "mode1_phased_all_inner60": {
+    "n_blocks": 912,
+    "pi_within": {
+     "n": 912,
+     "median": 0.018266285937552307
+    },
+    "dxy": {
+     "n": 912,
+     "median": 0.2849212374139056
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 912,
+     "median": 0.06249435387330247
+    },
+    "pi_over_dxy_ratio_of_medians": 0.06410994878215005,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 461,
+     "median": 0.026870748299319725
+    }
+   },
+   "mode1_phased_all_inner40": {
+    "n_blocks": 912,
+    "pi_within": {
+     "n": 912,
+     "median": 0.01496294002321355
+    },
+    "dxy": {
+     "n": 912,
+     "median": 0.28754606611064415
+    },
+    "pi_over_dxy_median_of_per_locus": {
+     "n": 912,
+     "median": 0.0515155288115279
+    },
+    "pi_over_dxy_ratio_of_medians": 0.052036670943208095,
+    "san_vs_yor_hom_proxy_for_HG_vs_YRI": {
+     "n": 461,
+     "median": 0.022506082725060828
+    }
+   },
+   "per_bp": {
+    "mode1_pi_within_bp": {
+     "n": 912,
+     "median": 0.00023438692256012704
+    },
+    "mode1_dxy_bp": {
+     "n": 912,
+     "median": 0.002374556634787069
+    },
+    "snp_density_per_bp": {
+     "n": 912,
+     "median": 0.008599537401435927
+    },
+    "modeH_hom_pi_within_bp": {
+     "n": 292,
+     "median": 0.0002904448433815424
+    },
+    "modeH_hom_dxy_bp": {
+     "n": 292,
+     "median": 0.002459826823670021
+    }
+   },
+   "cM": {
+    "n": 912,
+    "median": 0.017500158000000002,
+    "vs_REAL_DEEP_35": {
+     "n_emp": 35,
+     "n_sim": 912,
+     "median_emp": 0.02068,
+     "median_sim": 0.017500158000000002,
+     "ks_p": 0.05844510048643516,
+     "mannwhitney_p": 0.41894113882243866
+    },
+    "vs_uncensored_54": {
+     "n_emp": 54,
+     "n_sim": 912,
+     "median_emp": 0.021525,
+     "median_sim": 0.017500158000000002,
+     "ks_p": 0.0020314085039567116,
+     "mannwhitney_p": 0.08773437855568864
+    }
+   },
+   "tests_vs_empirical_homozygous": {
+    "pi_within": {
+     "n_emp": 28,
+     "n_sim": 292,
+     "median_emp": 0.024966909252749837,
+     "median_sim": 0.03539142273655548,
+     "ks_p": 0.0011750533313653981,
+     "mannwhitney_p": 0.00146912515773142
+    },
+    "dxy": {
+     "n_emp": 28,
+     "n_sim": 292,
+     "median_emp": 0.12213235490543242,
+     "median_sim": 0.2896060129545042,
+     "ks_p": 1.4768730085049254e-40,
+     "mannwhitney_p": 2.3252984591781397e-18
+    },
+    "pi_over_dxy": {
+     "n_emp": 28,
+     "n_sim": 292,
+     "median_emp": 0.16611616952241332,
+     "median_sim": 0.1201919868374445,
+     "ks_p": 0.05635958170482551,
+     "mannwhitney_p": 0.04757663814490957
+    },
+    "sy": {
+     "n_emp": 8,
+     "n_sim": 38,
+     "median_emp": 0.033052441323786264,
+     "median_sim": 0.045476236465067654,
+     "ks_p": 0.08547971246928064,
+     "mannwhitney_p": 0.0903104732151071
+    }
+   },
+   "per_bp_tests_modeH_vs_empirical": {
+    "pi_within_bp": {
+     "n_emp": 28,
+     "n_sim": 292,
+     "median_emp": 0.0005879183490968792,
+     "median_sim": 0.0002904448433815424,
+     "ks_p": 0.00019898435383061344,
+     "mannwhitney_p": 0.0003263845306299556
+    },
+    "dxy_bp": {
+     "n_emp": 28,
+     "n_sim": 292,
+     "median_emp": 0.0030991841838121786,
+     "median_sim": 0.002459826823670021,
+     "ks_p": 2.280898817274631e-06,
+     "mannwhitney_p": 7.294251385185108e-07
+    }
+   }
+  }
+ },
+ "empirical_cM": {
+  "REAL_DEEP_35": {
+   "n": 35,
+   "median": 0.02068
+  },
+  "uncensored_54": {
+   "n": 54,
+   "median": 0.021525
+  }
+ },
+ "simulation_edge_trim_mode1": {
+  "ModelA_ghost_pulse_120ka": {
+   "mode1_phased_all": {
+    "pi_within": 0.019337872226709827,
+    "dxy": 0.27391554586211075,
+    "pi_over_dxy": 0.07007124592154781
+   },
+   "mode1_phased_all_inner60": {
+    "pi_within": 0.009764229578471064,
+    "dxy": 0.27708360506064955,
+    "pi_over_dxy": 0.03406302622083233
+   },
+   "mode1_phased_all_inner40": {
+    "pi_within": 0.008118129758430787,
+    "dxy": 0.27826455624646695,
+    "pi_over_dxy": 0.028942959668821634
+   }
+  },
+  "ModelB_weak_stems_1.2Ma": {
+   "mode1_phased_all": {
+    "pi_within": 0.029844824285244063,
+    "dxy": 0.29952474777057725,
+    "pi_over_dxy": 0.09749232396912651
+   },
+   "mode1_phased_all_inner60": {
+    "pi_within": 0.020459471647609903,
+    "dxy": 0.3051036814413747,
+    "pi_over_dxy": 0.06693533532204314
+   },
+   "mode1_phased_all_inner40": {
+    "pi_within": 0.01822592715104388,
+    "dxy": 0.309812411692493,
+    "pi_over_dxy": 0.059352357677699655
+   }
+  },
+  "ModelB2_weak_stems_m1e-4": {
+   "mode1_phased_all": {
+    "pi_within": 0.026386092245634173,
+    "dxy": 0.3005101007612813,
+    "pi_over_dxy": 0.08282225744523233
+   },
+   "mode1_phased_all_inner60": {
+    "pi_within": 0.020387698491543964,
+    "dxy": 0.3089590746191746,
+    "pi_over_dxy": 0.06082017062812012
+   },
+   "mode1_phased_all_inner40": {
+    "pi_within": 0.016757444662184602,
+    "dxy": 0.31463596985420794,
+    "pi_over_dxy": 0.05388106324293006
+   }
+  },
+  "ModelD_550ka_split_120ka_pulse": {
+   "mode1_phased_all": {
+    "pi_within": 0.029813664596273288,
+    "dxy": 0.2962154973816026,
+    "pi_over_dxy": 0.10394082454623559
+   },
+   "mode1_phased_all_inner60": {
+    "pi_within": 0.020379230905546695,
+    "dxy": 0.3112724438281172,
+    "pi_over_dxy": 0.06661879954223478
+   },
+   "mode1_phased_all_inner40": {
+    "pi_within": 0.018356643356643356,
+    "dxy": 0.31058166685496924,
+    "pi_over_dxy": 0.05708026531978336
+   }
+  },
+  "ModelD_600ka_split_120ka_pulse": {
+   "mode1_phased_all": {
+    "pi_within": 0.025191782966541423,
+    "dxy": 0.29059055924727567,
+    "pi_over_dxy": 0.08406836324270231
+   },
+   "mode1_phased_all_inner60": {
+    "pi_within": 0.018101456186039686,
+    "dxy": 0.2996730308869037,
+    "pi_over_dxy": 0.06165038233454915
+   },
+   "mode1_phased_all_inner40": {
+    "pi_within": 0.015603715170278639,
+    "dxy": 0.30506065681945077,
+    "pi_over_dxy": 0.05271751279736723
+   }
+  },
+  "ModelD_700ka_split_120ka_pulse": {
+   "mode1_phased_all": {
+    "pi_within": 0.023809523809523808,
+    "dxy": 0.284359868935967,
+    "pi_over_dxy": 0.07816165168553282
+   },
+   "mode1_phased_all_inner60": {
+    "pi_within": 0.018229781872588394,
+    "dxy": 0.2972851362767329,
+    "pi_over_dxy": 0.057307144320678766
+   },
+   "mode1_phased_all_inner40": {
+    "pi_within": 0.016065310118173554,
+    "dxy": 0.29987972508591065,
+    "pi_over_dxy": 0.05306230243164405
+   }
+  },
+  "ModelE_Cousins2025_1.5Ma_split_300ka_merger20pct": {
+   "mode1_phased_all": {
+    "pi_within": 0.027360716306275682,
+    "dxy": 0.27778903718350084,
+    "pi_over_dxy": 0.09661932765844289
+   },
+   "mode1_phased_all_inner60": {
+    "pi_within": 0.018266285937552307,
+    "dxy": 0.2849212374139056,
+    "pi_over_dxy": 0.06249435387330247
+   },
+   "mode1_phased_all_inner40": {
+    "pi_within": 0.01496294002321355,
+    "dxy": 0.28754606611064415,
+    "pi_over_dxy": 0.0515155288115279
+   }
+  }
+ },
+ "test1_status": {
+  "empirical_full_window": "computed from saved track_c_homozygous_empirical.tsv + catalog GRCh38 spans",
+  "empirical_inner60_inner40": "NOT COMPUTED. Needs per-site HGDP genotypes; the slices (scratch/homlocus_*.npz) were deleted as scratch after the apples-to-apples round, no copy remains on the box, and Round 3 allows 0 GB new downloads. Re-fetching the 28 loci would be ~168 MB and needs approval.",
+  "inner60_hom_carrier_retention_count": "NOT COMPUTED (same reason)"
+ }
+}
